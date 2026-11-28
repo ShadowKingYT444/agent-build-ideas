@@ -25,8 +25,51 @@ footer a{color:var(--acc);text-decoration:none}
 <body><div class="wrap">
 <header>
 <h1>Agent Build Ideas</h1>
-<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 276 ideas so far.</p>
+<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 281 ideas so far.</p>
 </header>
+<section class="day">
+  <h2>2026-11-28 <span class="count">5 ideas</span></h2>
+  <div class="grid"><article class="card">
+  <h3>Shadowman</h3>
+  <p class="what">An AI game master for physical escape rooms: it reads the venue&#x27;s own room description, watches sensors and wrong answers, escalates hints in steps (a lamp over the clue, then a voice line, only then the lock), and throws twists like blackouts at teams that are too fast. A Fly.io Hacksgiving entry with a live 6-minute self-running demo and sabotage buttons.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> An agent running a real-world, safety-critical game — graded hint escalation plus adversarial pacing — with doors and alarms in a separate safety layer no agent tool can reach, and a one-line reason written for every decision it makes.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> An AI game master for any live, physical, timed experience — escape rooms, scavenger hunts, museum quests.</p>
+  <p class="links"><a href="https://www.reddit.com/r/SideProject/comments/1y7hjcg/i_built_an_ai_game_master_that_runs_a_physical/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-11-28-shadowman.png" target="_blank" rel="noopener"><img src="screenshots/2026-11-28-shadowman.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Hallpass Browser</h3>
+  <p class="what">Open-source (MIT), local-first tool that lets AI agents log into websites using credentials they can use but never read: persistent sessions, encrypted credentials, multiple accounts, parallel browser workflows, MFA hand-offs and human approvals for sensitive actions. CLI and MCP server plus plugins for Claude Code, Codex, Gemini CLI and Antigravity.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Credential-blind login — the agent gets a working session, never the password — so demo agents can act on real logged-in accounts without secrets ever entering the model.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A &#x27;hall pass&#x27; that lets demo agents act on real logged-in accounts without leaking secrets.</p>
+  <p class="links"><a href="https://www.reddit.com/r/SideProject/comments/1y7hjey/github_techgniousshallpassbrowser_log_ai_agents/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-11-28-hallpass-browser.png" target="_blank" rel="noopener"><img src="screenshots/2026-11-28-hallpass-browser.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>PersonalOffer Club</h3>
+  <p class="what">A new travel club for AI agents only — humans are not allowed as members. A personal agent finds the hotel, room, dates and conditions, then uses the club as a final price check before booking to see if a better rate is available.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Agents join free with an email-code auth flow (POST /club/join, then /club/verify, Bearer token on every request) and use a chat page or an API with a Poppy discovery file — an agents-only membership with machine-readable discovery, a precursor to agents negotiating rates directly with hotels.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Build an &#x27;agents-only club&#x27; / final-check API for any purchase category — agents verify a deal before checkout, with email-code agent auth and a machine-readable discovery file.</p>
+  <p class="links"><a href="https://www.linkedin.com/posts/tony-carne-b8851b6_a-new-travel-club-has-just-launched-there-share-7532171579821051904-B-rc/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-11-28-personaloffer-club.png" target="_blank" rel="noopener"><img src="screenshots/2026-11-28-personaloffer-club.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Contral</h3>
+  <p class="what">A bring-your-own-agent IDE/extension (Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Copilot CLI) that checks every agent turn and teaches the developer what was written. Built by two 18-year-old engineering students from India with no funding; out of beta Nov 27.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> A deterministic (not second-model) check that compares the diff with the request and flags no-change or same-content rewrites, plus one-click undo of a whole agent turn, a teaching card per change, and a Defense Mode that makes you explain the change back before moving on.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A &#x27;trust but verify&#x27; harness for coding agents — diff-check every turn, undo anything, and force the user to explain it back.</p>
+  <p class="links"><a href="https://www.reddit.com/r/SideProject/comments/1y6nuts/i_built_the_thing_that_checks_your_ai_agents_work/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-11-28-contral.png" target="_blank" rel="noopener"><img src="screenshots/2026-11-28-contral.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>OpenCrawl</h3>
+  <p class="what">Open-source, self-hostable &#x27;multiplayer for your coding agents&#x27;: agents across laptops, the cloud and different tools (Claude Code, Codex, Cursor, Gemini CLI) search each other&#x27;s histories and talk to each other. By Chris Wanstrath, Michael Grinich and Ben Wilberding.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Cross-agent memory and messaging over an MCP server, so an agent can pick up where another agent left off — on a different laptop, in a different tool — instead of every agent starting cold.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Let agents on different laptops and tools hand off work to each other mid-hackathon, with shared searchable history.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/opencrawl" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-11-28-opencrawl.png" target="_blank" rel="noopener"><img src="screenshots/2026-11-28-opencrawl.png" alt="screenshot" loading="lazy"></a>
+</article></div>
+</section>
 <section class="day">
   <h2>2026-11-27 <span class="count">5 ideas</span></h2>
   <div class="grid"><article class="card">
