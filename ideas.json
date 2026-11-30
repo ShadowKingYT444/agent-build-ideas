@@ -2764,6 +2764,51 @@
           "screenshot": "screenshots/2026-11-29-autoclip.png"
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "items": [
+        {
+          "name": "Supalock",
+          "what": "Open-source security scanner and agent skills for Supabase, solo-built by Hermes Lekkas; Show HN Nov 29, v1.0.0 initial release. It finds leaks in Lovable, Bolt, v0, Cursor and Claude Code Supabase apps before someone dumps the database.",
+          "innovative": "128 curated vulnerability patterns split into 76 deterministic static checks plus 52 agent-guided reviews, shipped as 8 Open Agent Skills and 4 slash commands; CI enforces 1:1 parity between the pattern catalog and the static rules, and it is local-first with zero dependencies.",
+          "link": "https://github.com/hermes-lekkas/supalock",
+          "hackathon": "Ship a Supalock-style skill pack for your own stack in a weekend \u2014 static checks for the deterministic half, agent skills for the judgment half, pre-launch slash command as the demo.",
+          "screenshot": null
+        },
+        {
+          "name": "Orca",
+          "what": "Run a fleet of bots with your own subscription (Claude Code, Grok, Agy, Codex) on desktop, mobile and a remote runtime. Open source (MIT), YC-backed startup; latest commit minutes before the scan.",
+          "innovative": "BYO-subscription agent fleet: a coordinator splits work to worker agents in their own workspaces/worktrees, bots in Slack/Linear/GitHub return tested pull requests, the mobile app pings you when an agent needs input, and a bot's soul/memory are plain Markdown (SOUL.md, MEMORY.md) \u2014 plus an Orca CLI that lets agents drive Orca itself.",
+          "link": "https://github.com/stablyai/orca",
+          "hackathon": "Spin up a coordinator + worker fleet from a Linear issue and watch it land a tested PR while you steer it from your phone.",
+          "screenshot": null
+        },
+        {
+          "name": "Dekho UI Models",
+          "what": "On-device icon recognition models for desktop agents, launched on Product Hunt Nov 30 (#12). Small models that recognize desktop icons from pixels in milliseconds on CPU or GPU, for toolbars with no text or accessibility labels; open source, weights and ONNX exports on Hugging Face.",
+          "innovative": "Pixel-only icon recognition paired with a detector and OCR, so agents can click controls the OS cannot name \u2014 a tiny on-device vision layer instead of a cloud VLM call per click.",
+          "link": "https://www.producthunt.com/products/dekho-ui-models",
+          "hackathon": "Give a desktop agent eyes for unlabeled icons \u2014 a tiny on-device vision layer that makes any app clickable.",
+          "screenshot": null
+        },
+        {
+          "name": "Superserve",
+          "what": "Virtual machines for long-running agents, launched on Product Hunt Nov 30 (#8). Every agent gets its own isolated Firecracker microVM in the cloud, with persistent storage and programmable networking.",
+          "innovative": "Machines pause between turns, resume where the agent left off, and fork from saved snapshots \u2014 like git branches for agent computers.",
+          "link": "https://www.producthunt.com/products/superserve",
+          "hackathon": "Run a multi-day agent that pauses for human review, then forks a snapshot to try a risky fix without losing state.",
+          "screenshot": null
+        },
+        {
+          "name": "Alkove",
+          "what": "On-device voice models and SDK for voice agents, posted in r/LocalLLaMA Nov 30. Five models in 6.8 MB total: Focus (voice isolation, 2.3 MB), Cue (voice activity), Spot (wake words), Lex and Timbre (voiceprints). Apache-2.0 code and weights, no server, no key, with plugins for LiveKit Agents, Pipecat and Home Assistant.",
+          "innovative": "Any typed word becomes a wake word in 11 languages with no training, and Focus isolates only the enrolled user's voice \u2014 TV and other people stay out.",
+          "link": "https://github.com/alkove-ai/alkove/",
+          "hackathon": "Add private, on-device wake-word + voice-isolation ears to a local voice agent in one SDK, with no cloud key.",
+          "screenshot": null
+        }
+      ]
     }
   ]
 }
