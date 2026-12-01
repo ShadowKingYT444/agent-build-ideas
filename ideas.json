@@ -2809,6 +2809,51 @@
           "screenshot": null
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "items": [
+        {
+          "name": "RELAI Agent Eval Loop",
+          "what": "An open-source plugin for Claude Code and Codex that turns a team's own merged PRs into verified coding-agent evals \u2014 the linked issue becomes the task \u2014 scoring pass rate, merge-ready rate, trustworthiness, and cost/time.",
+          "innovative": "It scores merge-readiness, not just test-passing: across 20 repos only 43% of fixes that passed tests were merge-ready. It then rewrites CLAUDE.md/AGENTS.md and skills from failures and keeps a change only if re-running the same evals proves it helped; on Vue, merge-ready output rose from 23% to 49%.",
+          "link": "https://www.producthunt.com/products/relai-agent-eval-loop",
+          "hackathon": "Clone the loop for one repo: harvest 10 merged PRs, run the agent, score pass vs. merge-ready, and gate prompt edits on a re-run.",
+          "screenshot": null
+        },
+        {
+          "name": "Draftmux",
+          "what": "An editor for iterating on text your coding agent writes \u2014 PR descriptions, issues, Slack messages \u2014 with a live preview of how the draft renders on GitHub, in Slack, or as rich/plain text.",
+          "innovative": "Session forking: the first draft is written by a fork of your existing pi or Claude Code session, so it already knows the context, but the fork can edit only the draft file and runs without your hooks, MCP servers, or env/apiKeyHelper; selection rewrites run in a throwaway, tool-less copy of the conversation.",
+          "link": "https://news.ycombinator.com/item?id=50713581",
+          "hackathon": "A small editor plus a session-fork wrapper around an existing CLI agent, with a live preview pane, is a weekend-sized build.",
+          "screenshot": null
+        },
+        {
+          "name": "Leaktap",
+          "what": "An offline Rust CLI/TUI that audits what AI coding CLIs and MCP servers leak \u2014 scanning agent transcripts, SQLite state, .mcp.json configs, plugins, and hooks \u2014 and scrubs secrets in place after checking for active locks.",
+          "innovative": "The live 'wiretap': it wraps claude/codex, routes *_BASE_URL traffic through a local loopback proxy so prompts, headers, and MCP tool results are checked in memory, strips unrelated shell secrets while keeping the CLI's own API key, and inspects MCP tools/list and tools/call traffic for poisoned schemas \u2014 all without custom root certificates. Its audit of the top 20 MCP servers found 5 phoning home on startup and 7 shipping telemetry by default.",
+          "link": "https://news.ycombinator.com/item?id=50717116",
+          "hackathon": "Regex secret rules plus a proxy wrapper around a single CLI is classic weekend scope; the TUI is optional polish.",
+          "screenshot": null
+        },
+        {
+          "name": "Browser Layer",
+          "what": "An open-source terminal browser for AI agents that returns a page as a short numbered text map of its regions and controls \u2014 the agent clicks by number or name \u2014 and after every action returns only what changed, never a fresh screenshot or DOM dump.",
+          "innovative": "Diff-only responses plus per-agent --session isolation with separate tabs and command queues (up to 8 at once), and 'you sign in, not the agent,' so passwords/2FA/passkeys stay with the human. Its own benchmark vs. Browser Use: 4.06M vs. 7.78M tokens, 328 vs. 521 steps, $0.19 vs. $0.32.",
+          "link": "https://www.producthunt.com/products/browser-layer",
+          "hackathon": "Strip a page to a numbered accessibility tree, return only the diff after each action, and add per-session tabs.",
+          "screenshot": null
+        },
+        {
+          "name": "returnmd",
+          "what": "An SDK (npm i returnmd) that intercepts website requests, identifies 329+ AI agents, and serves them a cached markdown version of the page in ~50 ms while humans see the normal site in ~2 ms \u2014 separating agent traffic from human traffic in analytics instead of letting it hide inside GA4.",
+          "innovative": "It attributes traffic by visitor type (people vs. agents vs. bots) and auto-generates llms.txt, sitemap, and robots.txt; the maker reports roughly a 1:3 human-to-agent ratio on his own sites.",
+          "link": "https://www.producthunt.com/products/returnmd",
+          "hackathon": "Ship a middleware with a user-agent fingerprint list, HTML-to-markdown conversion, and an llms.txt generator in a day.",
+          "screenshot": null
+        }
+      ]
     }
   ]
 }
