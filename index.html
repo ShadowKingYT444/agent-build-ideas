@@ -25,8 +25,51 @@ footer a{color:var(--acc);text-decoration:none}
 <body><div class="wrap">
 <header>
 <h1>Agent Build Ideas</h1>
-<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 291 ideas so far.</p>
+<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 296 ideas so far.</p>
 </header>
+<section class="day">
+  <h2>2026-12-01 <span class="count">5 ideas</span></h2>
+  <div class="grid"><article class="card">
+  <h3>RELAI Agent Eval Loop</h3>
+  <p class="what">An open-source plugin for Claude Code and Codex that turns a team&#x27;s own merged PRs into verified coding-agent evals — the linked issue becomes the task — scoring pass rate, merge-ready rate, trustworthiness, and cost/time.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> It scores merge-readiness, not just test-passing: across 20 repos only 43% of fixes that passed tests were merge-ready. It then rewrites CLAUDE.md/AGENTS.md and skills from failures and keeps a change only if re-running the same evals proves it helped; on Vue, merge-ready output rose from 23% to 49%.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Clone the loop for one repo: harvest 10 merged PRs, run the agent, score pass vs. merge-ready, and gate prompt edits on a re-run.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/relai-agent-eval-loop" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  
+</article>
+<article class="card">
+  <h3>Draftmux</h3>
+  <p class="what">An editor for iterating on text your coding agent writes — PR descriptions, issues, Slack messages — with a live preview of how the draft renders on GitHub, in Slack, or as rich/plain text.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Session forking: the first draft is written by a fork of your existing pi or Claude Code session, so it already knows the context, but the fork can edit only the draft file and runs without your hooks, MCP servers, or env/apiKeyHelper; selection rewrites run in a throwaway, tool-less copy of the conversation.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A small editor plus a session-fork wrapper around an existing CLI agent, with a live preview pane, is a weekend-sized build.</p>
+  <p class="links"><a href="https://news.ycombinator.com/item?id=50713581" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  
+</article>
+<article class="card">
+  <h3>Leaktap</h3>
+  <p class="what">An offline Rust CLI/TUI that audits what AI coding CLIs and MCP servers leak — scanning agent transcripts, SQLite state, .mcp.json configs, plugins, and hooks — and scrubs secrets in place after checking for active locks.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> The live &#x27;wiretap&#x27;: it wraps claude/codex, routes *_BASE_URL traffic through a local loopback proxy so prompts, headers, and MCP tool results are checked in memory, strips unrelated shell secrets while keeping the CLI&#x27;s own API key, and inspects MCP tools/list and tools/call traffic for poisoned schemas — all without custom root certificates. Its audit of the top 20 MCP servers found 5 phoning home on startup and 7 shipping telemetry by default.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Regex secret rules plus a proxy wrapper around a single CLI is classic weekend scope; the TUI is optional polish.</p>
+  <p class="links"><a href="https://news.ycombinator.com/item?id=50717116" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  
+</article>
+<article class="card">
+  <h3>Browser Layer</h3>
+  <p class="what">An open-source terminal browser for AI agents that returns a page as a short numbered text map of its regions and controls — the agent clicks by number or name — and after every action returns only what changed, never a fresh screenshot or DOM dump.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Diff-only responses plus per-agent --session isolation with separate tabs and command queues (up to 8 at once), and &#x27;you sign in, not the agent,&#x27; so passwords/2FA/passkeys stay with the human. Its own benchmark vs. Browser Use: 4.06M vs. 7.78M tokens, 328 vs. 521 steps, $0.19 vs. $0.32.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Strip a page to a numbered accessibility tree, return only the diff after each action, and add per-session tabs.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/browser-layer" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  
+</article>
+<article class="card">
+  <h3>returnmd</h3>
+  <p class="what">An SDK (npm i returnmd) that intercepts website requests, identifies 329+ AI agents, and serves them a cached markdown version of the page in ~50 ms while humans see the normal site in ~2 ms — separating agent traffic from human traffic in analytics instead of letting it hide inside GA4.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> It attributes traffic by visitor type (people vs. agents vs. bots) and auto-generates llms.txt, sitemap, and robots.txt; the maker reports roughly a 1:3 human-to-agent ratio on his own sites.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Ship a middleware with a user-agent fingerprint list, HTML-to-markdown conversion, and an llms.txt generator in a day.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/returnmd" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  
+</article></div>
+</section>
 <section class="day">
   <h2>2026-11-30 <span class="count">5 ideas</span></h2>
   <div class="grid"><article class="card">
