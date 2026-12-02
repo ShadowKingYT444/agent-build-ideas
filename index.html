@@ -25,8 +25,51 @@ footer a{color:var(--acc);text-decoration:none}
 <body><div class="wrap">
 <header>
 <h1>Agent Build Ideas</h1>
-<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 296 ideas so far.</p>
+<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 301 ideas so far.</p>
 </header>
+<section class="day">
+  <h2>2026-12-02 <span class="count">5 ideas</span></h2>
+  <div class="grid"><article class="card">
+  <h3>Keynod</h3>
+  <p class="what">A local Mac MCP gateway that lets AI agents use your API keys without ever seeing them — keys live in macOS Keychain, the agent only ever sees &quot;&lt;concealed&gt;&quot;. Solo maker, MIT open source, launched on Product Hunt Dec 2.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> The agent never touches a secret: Keynod swaps a placeholder for the real key at the network edge, and each use triggers a Touch ID approval prompt — so credential theft via prompt injection becomes structurally impossible, not just discouraged.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A scoped weekend build is a single-provider proxy that redacts one secret and gates calls behind an approval click.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/keynod" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-02-keynod-1.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-02-keynod-1.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Precedent</h3>
+  <p class="what">An MCP catalogue of evidence for system design, so coding agents design from what real teams actually ran instead of from memory — 466 systems, 1,491 records of decisions and failures.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Each record keeps what was chosen, what was rejected, what forced the choice, and what it cost, with every fact tied to a source passage — deliberately weighted toward small-team systems. Measured effect: a judge preferred the Precedent-assisted design in 45 of 56 pairs, with fewer components (3.9 vs 5.4 small, 6.6 vs 10.0 large).</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A weekend version is ~30 hand-curated decision records (chosen/rejected/forced/cost) from public engineering posts, served over MCP.</p>
+  <p class="links"><a href="https://precedents.dev/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-02-precedent.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-02-precedent.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Subagents-MCP</h3>
+  <p class="what">Exposes DeepSeek, Qwen, GLM (local Ollama), Kimi Code, Gemini, Codex, and Claude as subagents inside Claude Code and claude.ai, with $0 API billing and no API keys. Solo project, MIT.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> It drives the models through their locally signed-in subscription CLIs instead of pay-per-token APIs, hard-strips every *_API_KEY before spawning a CLI, and runs each runner in an isolated empty 0700 directory with tool lockout — plus a built-in single-owner OAuth 2.1 MCP Custom Connector so it works in claude.ai web/mobile.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Wrap one subscription CLI (e.g. Gemini CLI) as an MCP server that strips API keys, runs it sandboxed/read-only, and returns a conversation_id for multi-turn use.</p>
+  <p class="links"><a href="https://github.com/aattaran/subagents-mcp" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-02-subagents-mcp-1.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-02-subagents-mcp-1.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>gstack</h3>
+  <p class="what">A toolkit for shipping agent-written code you can trust — review, QA, a destructive-command guard, and pull requests that carry their own evidence, for Claude Code and other coding agents. A side project by Garry Tan.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Skills are deleted if they lose their evals — the system grades its own tooling and removes what fails, rather than accumulating prompts — and the destructive-command guard caught 98.1% of 254,000 replayed dangerous commands in its tests.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> An evidence-carrying PR generator plus a destructive-command blocklist/guard for one shell, with a small replay eval, is a weekend build.</p>
+  <p class="links"><a href="https://github.com/garrytan/gstack" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-02-gstack-1.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-02-gstack-1.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Quantum Lab Bench</h3>
+  <p class="what">A personal side project by Maciej Malinowski that evaluates frontier AI agents on challenging system-identification and control tasks typical in a quantum computing lab — live eval site with results (GPT-6.1 Sol 96.1%, Claude Opus 5.5 82.3%). Project: https://m-malinowski.github.io/qlab-bench/</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> &quot;Gray-box&quot; cards hide physics from the agent — a delayed control line, a missing three-body interaction, leakage into an extra level — that the agent must discover from measurement data before it can control the system; each of 41 cards tests known control, prediction of unseen experiments, and a newly revealed control with no further measurements, scored by gate fidelity up to 99.999%.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A weekend version is one simulated system, a few cards, and agent tools for experiments plus a Python workspace, scored by gate fidelity — the gray-box hidden-physics twist is the weekend-sized insight.</p>
+  <p class="links"><a href="https://www.linkedin.com/posts/m-s-malinowski_introducing-quantum-lab-bench-frontier-ai-ugcPost-7533558579337842688-3QiS/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-02-quantum-lab-bench-1.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-02-quantum-lab-bench-1.png" alt="screenshot" loading="lazy"></a>
+</article></div>
+</section>
 <section class="day">
   <h2>2026-12-01 <span class="count">5 ideas</span></h2>
   <div class="grid"><article class="card">
