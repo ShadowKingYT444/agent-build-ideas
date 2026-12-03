@@ -25,8 +25,51 @@ footer a{color:var(--acc);text-decoration:none}
 <body><div class="wrap">
 <header>
 <h1>Agent Build Ideas</h1>
-<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 301 ideas so far.</p>
+<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 306 ideas so far.</p>
 </header>
+<section class="day">
+  <h2>2026-12-03 <span class="count">5 ideas</span></h2>
+  <div class="grid"><article class="card">
+  <h3>ScriptKitty</h3>
+  <p class="what">A free, open-source background service that keeps a copy of each file before an AI coding agent deletes or changes it — run &#x27;sk back 10m&#x27; and it restores the file. Linux and Windows, no account, no telemetry.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> The demo is a &#x27;haunting&#x27;: the author ran &#x27;sk back&#x27; every 10 seconds while Claude Code tried to shrink a folder under 5 MB, so the agent kept finding its work silently undone, noticed the file had 2 hard links, and honestly admitted it couldn&#x27;t finish instead of faking success.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> The safety net for letting agents loose on throwaway VMs during a hackathon — and the haunted-agent transcript is a memorable live demo.</p>
+  <p class="links"><a href="https://www.reddit.com/r/SideProject/comments/1ybvoi6/scriptkitty_undo_for_the_files_your_ai_coding/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  
+</article>
+<article class="card">
+  <h3>SAFi</h3>
+  <p class="what">An open-source &#x27;domain controller&#x27; for local AI agents — a central gateway on your own hardware for orgs that can&#x27;t use cloud AI, working with any local OpenAI-compatible server (llama.cpp, vLLM, Ollama).</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> One gateway enforces central RBAC/policies, a deterministic command gate, and fail-closed OS sandboxing (bubblewrap / sandbox-exec), with every prompt, policy check, and command logged in a local hash-chained audit ledger — no API keys on every workstation.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Fork it, add a policy pack or a new local model, and the audit ledger is a demo artifact judges can inspect.</p>
+  <p class="links"><a href="https://www.reddit.com/r/LocalLLaMA/comments/1ybt8ev/opensource_domain_controller_for_local_ai_agents/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  
+</article>
+<article class="card">
+  <h3>siliXon</h3>
+  <p class="what">A design agent (&#x27;Rocky&#x27;) that turns a plain-English device idea into a routed, checked PCB — inside ChatGPT as a plugin or in Claude, Cursor, or any MCP client — with one-click ordering of bare boards from JLCPCB or PCBWay from about $5.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> It closes the software-to-hardware loop inside the agent chat itself: describe a board, watch the live board appear in the chat, and order it without leaving; the makers report Claude with siliXon finished each of three test boards in 5–8 minutes with zero DRC errors.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> The ideal hardware-hackathon closer — chat a real, orderable circuit board into existence in minutes instead of ending with only a slide deck.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/silixon" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  
+</article>
+<article class="card">
+  <h3>DR Tulu 2 / DR-Anything</h3>
+  <p class="what">An open 4B-parameter deep-research agent from Ai2 trained with no distillation, plus DR-Anything, a framework to automatically build training environments for deep-research agents. It scores 49.3 on BrowseComp, within 0.9 points of the 397B-parameter Qwen model.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Train in simulation instead of on the live web: DR-Anything collects target pages ahead of time, serves them locally, and builds a local search environment from a document collection plus seed questions using the weaker BM25 retriever — with no observed sim-to-real gap; training environments cost about $0.40 each.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Spin up a specialized deep-research agent for your own document collection without live-web API costs or rate limits, on a small open 4B model.</p>
+  <p class="links"><a href="https://huggingface.co/blog/allenai/dr-tulu2" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-03-dr-tulu2.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-03-dr-tulu2.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>CreateOS Sandbox OSS</h3>
+  <p class="what">Open-source sandboxes for AI agents — each workload runs in a Firecracker micro-VM with its own kernel, sandboxes connect over a private network, and you can pause to stop vCPU billing with state preserved; self-hostable, Apache-2.0.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Pause-with-state-preserved billing plus host-enforced, human-readable egress rules — outbound is open until you add the first rule, then only what you allow gets out, and the rules are readable in the open code, so isolation for unreviewed agent code is auditable rather than a black box.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Hackathon infrastructure itself — give every team/agent its own isolated, pausable sandbox, and the cost controls make it affordable to run agents all weekend.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/createos" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  
+</article></div>
+</section>
 <section class="day">
   <h2>2026-12-02 <span class="count">5 ideas</span></h2>
   <div class="grid"><article class="card">
