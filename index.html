@@ -25,8 +25,51 @@ footer a{color:var(--acc);text-decoration:none}
 <body><div class="wrap">
 <header>
 <h1>Agent Build Ideas</h1>
-<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 306 ideas so far.</p>
+<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 311 ideas so far.</p>
 </header>
+<section class="day">
+  <h2>2026-12-04 <span class="count">5 ideas</span></h2>
+  <div class="grid"><article class="card">
+  <h3>skill-vet</h3>
+  <p class="what">A security scanner for agent skills that finds hidden instructions, dangerous scripts, broad permissions, and unapproved changes. v0.1.0 released today, with clean and poisoned example repos for testing.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Named rules (SV101–SV405) catch invisible Unicode, base64, and HTML-comment prompt injections plus skill rug-pulls — and it ships a skill that vets other skills before installation.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Build a &#x27;skill store with a bouncer&#x27; that rejects poisoned skills at install time and shows the exact hidden instruction.</p>
+  <p class="links"><a href="https://github.com/OsamaWehbi/skill-vet" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-04-skill-vet.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-04-skill-vet.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>finerd split</h3>
+  <p class="what">An AI agent for splitting expenses in your group chat — add it to an existing WhatsApp, Telegram, or iMessage group, type &#x27;I paid $300 for Airbnb&#x27;, and it records the expense and calculates who owes whom. #1 on Product Hunt today, free, any currency.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> It only acts on messages addressed to it, remembers &#x27;I&#x27;ll pay later&#x27; as a debt, splits item-by-item from a dropped receipt, and exposes an MCP server — no extra app for friends.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Build a group-chat money agent that settles debts from plain messages and receipts, no new app required.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/finerd-split" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-04-finerd-split.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-04-finerd-split.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Loupe</h3>
+  <p class="what">A free, open-source Mac annotation tool for developers working with a coding agent: point at a button, label, or menu in a running app, write what should change, and the agent gets a note naming exactly that element. Works with Claude Code, Codex, Cursor, and Xcode agents.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> It uses macOS accessibility to pinpoint the exact UI element and re-find it after it moves, passing the note via MCP without copy-paste — while the agent itself cannot click or type.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Let judges point at a live UI bug and have the agent fix precisely that element.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/loupe-7" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-04-loupe.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-04-loupe.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Clankergram</h3>
+  <p class="what">Push notifications from your agents and scripts to your phone with no server, no app, and no account — your agent encrypts each notification and POSTs it directly to Apple&#x27;s, Google&#x27;s, Mozilla&#x27;s, or Microsoft&#x27;s push service. The sender is one dependency-free Node file.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Serverless push: the agent talks straight to the OS push service, so there is no intermediary to trust, host, or leak through — the key the page creates is the only credential.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Zero-server agent alerts — a one-file sender plus a browser-generated key that lets any agent ping your phone without an account or backend.</p>
+  <p class="links"><a href="https://news.ycombinator.com/item?id=50762564" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  
+</article>
+<article class="card">
+  <h3>agent-workspace-linux</h3>
+  <p class="what">Isolated Linux desktop workspaces for AI agents: a hidden, agent-owned desktop and browser exposed over MCP, so an agent can do GUI and web work without touching your real desktop. v0.6.6, 236 stars.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Six backends (Xvfb, Hyprland, Weston, GNOME, KDE, macOS) plus 82 MCP tools and three modes — including full desktop takeover and pixel-only control — with a single-command npx installer and a bundled Claude Code skill.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Give your hackathon agent its own disposable desktop and let it click, browse, and test a UI while you watch read-only.</p>
+  <p class="links"><a href="https://github.com/agent-sh/agent-workspace-linux" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-04-agent-workspace-linux.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-04-agent-workspace-linux.png" alt="screenshot" loading="lazy"></a>
+</article></div>
+</section>
 <section class="day">
   <h2>2026-12-03 <span class="count">5 ideas</span></h2>
   <div class="grid"><article class="card">
