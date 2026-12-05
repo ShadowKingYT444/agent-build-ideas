@@ -25,8 +25,51 @@ footer a{color:var(--acc);text-decoration:none}
 <body><div class="wrap">
 <header>
 <h1>Agent Build Ideas</h1>
-<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 311 ideas so far.</p>
+<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 316 ideas so far.</p>
 </header>
+<section class="day">
+  <h2>2026-12-05 <span class="count">5 ideas</span></h2>
+  <div class="grid"><article class="card">
+  <h3>parmanu</h3>
+  <p class="what">A coding-agent harness built for small local models (MIT, npm i -g parmanu), solo-built on two GPUs. Works with anything OpenAI-compatible; posted to r/LocalLLaMA Dec 5, 2026.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> The harness, not the model, does the work: it forces a plan plus real tests before touching code, refuses to accept &#x27;done&#x27; until tests prove it, and when stuck races a second attempt against the first. On aider polyglot (45 exercises, 6 languages), Qwen3.5 9B scored 41/45 with parmanu vs 8 with aider and 26 with Claude Code on the same model; Qwen3.5 27B hit 45/45, matching Claude Code + Haiku 5.5.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Run a real coding agent on cheap small local models with no cloud API budget — the proof-required loop makes tiny models usable on a hackathon laptop.</p>
+  <p class="links"><a href="https://www.reddit.com/r/LocalLLaMA/comments/1ydfg94/i_built_a_coding_agent_for_small_local_models/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-05-parmanu.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-05-parmanu.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Make Me a Million-Bench</h3>
+  <p class="what">An Andon Labs eval (andonlabs.com/evals/mmm-bench) where frontier AIs get just over 3 days, with no human help, to conceive and run real businesses, scored mainly on profit. Posted to HN Dec 5, 2026 (221 points, front page).</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> It replaces code correctness with real-world profit as the eval metric — agents must acquire customers, spend real money, and survive contact with real users, exposing taste, trust, and customer-acquisition failures that SWE benchmarks miss.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A perfect hackathon eval template — give every team&#x27;s agent the same 3-day, real-money business brief and rank by profit, not demo polish.</p>
+  <p class="links"><a href="https://news.ycombinator.com/item?id=50769052" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-05-million-bench.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-05-million-bench.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>CybeDefend Open Source</h3>
+  <p class="what">Open-source AppSec (the open-source Snyk alternative) as a security-audit skill for your coding agent: one command, /cybedefend, runs a full repo audit, with a self-hosted dashboard and no API key. Product Hunt Dec 5, 2026, #4 of the day.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Open-source scanners (Opengrep, Trivy, Gitleaks, zizmor) find known patterns first, then your own coding agent hunts what they miss — business logic, access-rights and tenant-isolation flaws — and proves each flaw with an exploit written as a failing test, ending in a SHIP or NOT YET verdict with the fix. On a Go banking API with 40 planted business-logic flaws, the open scanners found 0.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Run /cybedefend in your coding agent minutes before demo for a SHIP/NOT YET security verdict with exploit-as-test proof — a credible security gate for agent-written code.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/cybedefend" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-05-cybedefend.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-05-cybedefend.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>OpenSwarm</h3>
+  <p class="what">An open-source MCP server (MIT, ~2,000 lines of Python) that turns any coding agent into a team — one coordinator, many workers, one shared board — for Claude Code, Codex, DeepSeek Harness, Cursor, Gemini CLI and every MCP client. Latest commit Dec 3, 2026.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Parked workers run no process at all — a daemon resumes them only when @mentioned on the shared board.jsonl — and stall detection is done in code (swarm_wait returns [idle], failed turns post as [error]) instead of with an LLM watchdog; workers can also be mixed across vendors in one swarm, each in its own git worktree.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A clean-room rebuild of Google Antigravity&#x27;s native swarm mode for any harness — the README demo has a coordinator split a library into three modules, a reviewer catch a real bug, and the first brief merge in about four minutes.</p>
+  <p class="links"><a href="https://github.com/neumyor/OpenSwarm" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-05-openswarm.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-05-openswarm.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Forma</h3>
+  <p class="what">A tiny pure-Rust replacement for headless Blender (github.com/wrong-nebula/forma), built specifically so AI agents can do 3D work without launching the full Blender stack. Posted to HN Dec 4, 2026.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Shrinking the tool to fit the agent loop — ~530x smaller binary (1.2 MB), ~77-89x faster, ~16-36x less RAM, 3.49x fewer tokens (up to 15.5x), and +16.4 percentage points pass rate, per the author — so agents can iterate on 3D scenes cheaply and repeatedly instead of paying Blender&#x27;s startup/token cost every turn.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> The cleanest hackathon lesson in the set — re-implementing just the headless slice an agent actually needs beats wrapping a giant GUI app.</p>
+  <p class="links"><a href="https://news.ycombinator.com/item?id=50758319" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-05-forma.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-05-forma.png" alt="screenshot" loading="lazy"></a>
+</article></div>
+</section>
 <section class="day">
   <h2>2026-12-04 <span class="count">5 ideas</span></h2>
   <div class="grid"><article class="card">
