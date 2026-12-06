@@ -25,8 +25,51 @@ footer a{color:var(--acc);text-decoration:none}
 <body><div class="wrap">
 <header>
 <h1>Agent Build Ideas</h1>
-<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 316 ideas so far.</p>
+<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 321 ideas so far.</p>
 </header>
+<section class="day">
+  <h2>2026-12-06 <span class="count">5 ideas</span></h2>
+  <div class="grid"><article class="card">
+  <h3>PandaProbe</h3>
+  <p class="what">Open-source (AGPL-3.0) agent engineering platform that helps agents make fewer mistakes, via a closed Trace-Evaluate-Reflect-Validate loop with a technical report (arXiv 2612.05227) beating the baseline in all 16 paired comparisons.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> The agent proposes revisions to its own operating rules with evidence — but it cannot approve its own changes; a rule only reaches future runs after validation, so the agent measurably improves between runs instead of drifting.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Add the reflect-and-validate loop to your agent and demo it measurably improving between runs.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/pandaprobe" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-06-pandaprobe.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-06-pandaprobe.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Forkbase</h3>
+  <p class="what">A self-hostable Supabase alternative built for autonomous AI agents: database, auth, REST, storage, realtime, jobs and MCP in one binary.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Every agent run writes to its own fork of your data, created in milliseconds; merge policies auto-merge safe changes while risky ones wait in an approvals inbox with a row-by-row diff, and every merge is recorded in a ledger and undoable row by row.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Let agents write to production-shaped data with zero blast radius — fork, approve, undo.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/forkbase" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-06-forkbase.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-06-forkbase.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Claude + $100 drone</h3>
+  <p class="what">An indie builder wired a $100 Ryze Tello drone to Claude and had it autonomously find a picture hanging on a wall (HN front page, 291 points).</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Claude never sends commands itself: a small Python harness over raw UDP decides, Depth Anything V2 turns each camera frame into distances in metres, a collision guard refuses any move ending closer than 0.35 m, and a frame matcher grades &#x27;done&#x27; so Claude cannot claim success.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A $100 drone + a depth model + a hard safety guard is a complete embodied-agent demo — copy the harness, swap in your own task.</p>
+  <p class="links"><a href="https://news.ycombinator.com/item?id=50778976" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-06-claude-drone.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-06-claude-drone.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Decepticon</h3>
+  <p class="what">An autonomous offensive-security agent that plans, executes and learns from red-team operations with 16 specialist agents (recon, network, web, AD, privilege escalation); reports 98.08% on XBOW (102/104).</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Every objective gets a fresh context with a shared Neo4j knowledge graph for persistent learning, agents keep persistent tmux interactive shells so sessions survive, and targets run in a two-network sandbox.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Build a one-click &#x27;red-team my hackathon app&#x27; bot that returns a ranked, reproducible finding list before demo day.</p>
+  <p class="links"><a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-06-decepticon.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-06-decepticon.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>EDITH</h3>
+  <p class="what">An open-source iPhone app that turns AirPods into a hands-free computer: talk and get answers in your ear, code by voice, and move the laptop cursor by turning your head.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Anything that sends or changes something waits for a nod — &#x27;Tell Claude Code to add a login page&#x27; types into your laptop terminal and only runs on a nod — and its own on-device EDITH-Small 0.6B scores 94.2% on Google&#x27;s Mobile Action benchmark.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A nod-gated voice agent is the most demo-able hands-free coding setup — build a feature without touching a keyboard.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/edith-6" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-06-edith.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-06-edith.png" alt="screenshot" loading="lazy"></a>
+</article></div>
+</section>
 <section class="day">
   <h2>2026-12-05 <span class="count">5 ideas</span></h2>
   <div class="grid"><article class="card">
