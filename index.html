@@ -25,8 +25,51 @@ footer a{color:var(--acc);text-decoration:none}
 <body><div class="wrap">
 <header>
 <h1>Agent Build Ideas</h1>
-<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 321 ideas so far.</p>
+<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 326 ideas so far.</p>
 </header>
+<section class="day">
+  <h2>2026-12-07 <span class="count">5 ideas</span></h2>
+  <div class="grid"><article class="card">
+  <h3>Reflex</h3>
+  <p class="what">Claude does a computer task once; Reflex compiles the run into a skill that replays locally with a check around every step — 7x faster on 10 Windows tasks, 50 of 50 replays passed, zero model calls.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> It turns a one-off agent demonstration into a deterministic, verifiable replay: every step carries pre/post checks, so a failed check goes back to Claude instead of clicking blindly — and with new inputs the skill stops at the one choice that needs a decision, then carries on.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A record-once, replay-with-checks prototype for one app or browser flow is a weekend build; the compile step (turning a trace into checked steps) is the core.</p>
+  <p class="links"><a href="https://github.com/LovRanRan/reflex" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-07-reflex.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-07-reflex.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Nakedeye</h3>
+  <p class="what">A 1.9 MB single-binary Rust browser for AI agents that only reads what a human can actually see — visible text in viewport order, pixel-positioned clickable elements, numbered links — via MCP, CLI, or API.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> It runs its own CSS cascade to compute what is actually on screen and drops everything else, so hidden prompt injections (white-on-white text, display:none, off-screen boxes, poisoned alt text, HTML comments) never reach the model — and it tells the agent exactly what it removed and why.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A headless-browser wrapper plus a visibility filter and markdown extractor is a weekend build; no need to write a browser engine.</p>
+  <p class="links"><a href="https://github.com/ixchio/nakedeye" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-07-nakedeye.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-07-nakedeye.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>axel.md</h3>
+  <p class="what">Terminal agent orchestration designed for Rex — named agents you can summon anytime, organized in threads, orchestrating Claude Code, Codex and OpenCode with durable sessions, dispatchable to other machines over Tailscale.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Per-turn revert tracked via worktrees: a bad turn can be rolled back to exactly what that turn touched — plus token monitoring and diff views inside the terminal.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A minimal terminal orchestrator with named agents, per-turn worktree snapshots and a token tally is a weekend build.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/axel-3" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-07-axel-md.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-07-axel-md.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Elyro</h3>
+  <p class="what">A simulated company (Brightcoil, a 9-person B2B SaaS startup) with months of history across Gmail, Slack, Calendar, Stripe, HubSpot, Jira, Help Scout, Drive, QuickBooks and Gusto; your agent works as one employee and gets a report card on what it got right, missed, or made up.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> The eval is a whole fake company with longitudinal, cross-tool contradictions — the same number differs in Slack, Stripe and an old update; a meeting moved by message after the calendar was set — so grading tests whether the agent reconciles history instead of answering from one document, with deliberately built trap tests.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A weekend version can fake one small company, 2-3 mock tools and a handful of trap tests with deterministic grading.</p>
+  <p class="links"><a href="https://elyro.ai/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-07-elyro.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-07-elyro.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>OpenWorker</h3>
+  <p class="what">Andrew Ng&#x27;s team&#x27;s open-source desktop AI coworker (macOS/Windows, MIT) that researches, writes, reviews code and runs scheduled jobs across GitHub, Slack, email and calendars, plus a Harness SDK (TypeScript/Rust) for building your own agentic apps.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Governance is the architecture, not a plugin: hard floors no mode can lower, a ladder of earned autonomy (one-off approvals graduate to standing rules), a full audit trail of every tool call with its approval provenance, and commands sandboxed in NVIDIA OpenShell containers that hold the session&#x27;s folders and nothing else.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> The Harness SDK handles the agent loop, tool calls, approvals and durable sessions — build the product experience on top in a weekend.</p>
+  <p class="links"><a href="https://github.com/andrewyng/openworker" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-07-openworker.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-07-openworker.png" alt="screenshot" loading="lazy"></a>
+</article></div>
+</section>
 <section class="day">
   <h2>2026-12-06 <span class="count">5 ideas</span></h2>
   <div class="grid"><article class="card">
