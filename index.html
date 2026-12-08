@@ -25,8 +25,51 @@ footer a{color:var(--acc);text-decoration:none}
 <body><div class="wrap">
 <header>
 <h1>Agent Build Ideas</h1>
-<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 326 ideas so far.</p>
+<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 331 ideas so far.</p>
 </header>
+<section class="day">
+  <h2>2026-12-08 <span class="count">5 ideas</span></h2>
+  <div class="grid"><article class="card">
+  <h3>Ooz</h3>
+  <p class="what">Open-source Rust CLI (Show HN, Dec 8) that runs coding agents like Claude Code and Codex inside sandboxed E2B/Daytona VMs, so agent runs are isolated, repeatable, and parallelizable.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> The Docker/Git metaphor is literal: `ooz fork` forks a running agent via a copy-on-write disk snapshot plus a checkpoint of its conversation history and plan file, so two agents diverge from the same state, and `ooz merge` merges a fork back through a structured plan file the agents read and write.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Fork-one-agent-into-two-approaches and merge the winner back is a clean scoped demo — one CLI, one sandbox, one plan file.</p>
+  <p class="links"><a href="https://github.com/jb41/ooz" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-08-ooz-1.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-08-ooz-1.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>OpenCLI</h3>
+  <p class="what">Open-source tool (32.6k stars, commit Dec 7) that turns any website into a CLI and automates the user&#x27;s already-logged-in Chrome for AI agents like Claude Code, Cursor, and MCP clients.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> No API keys or screenshots: it drives the real logged-in browser and returns a strict JSON contract plus structured DOM snapshots, with 170+ built-in site adapters, per-site warm-tab slot pools, and an adapter-author skill so agents can write new adapters themselves.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Ship one adapter plus the JSON/CLI contract for 2-3 sites — the demo is a working command, not a slide.</p>
+  <p class="links"><a href="https://github.com/jackwener/OpenCLI" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-08-opencli-1.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-08-opencli-1.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Evals by Agnost AI</h3>
+  <p class="what">Product Hunt #1 today (Dec 8): self-maintaining evals for AI agents, built from production traces instead of hand-written test cases.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> It turns real production conversations into golden datasets, writes LLM judges and Python checks from where the agent actually failed, calibrates them with human review, simulates tools and world state to test the real agent — then the evals update themselves as traffic changes, and it opens PRs with fixes tested against past runs.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Ingest traces from one agent, auto-generate judges from its failures, add a human approve/reject calibration step, run the evals in CI.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/agnost-ai" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-08-evals-by-agnost-ai-1.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-08-evals-by-agnost-ai-1.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Loopback Inbox</h3>
+  <p class="what">Open-source inbox (Product Hunt, Dec 8, solo maker) for every question from every agent you run, answerable from your phone.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Agent questions arrive as structured, actionable cards — e.g. a proposed architecture diagram with Approve / Request changes / Ask back — instead of a wall of terminal text, so answering from your phone lets the agent carry straight on instead of stalling for 30 minutes unnoticed.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A question queue plus one MCP tool for agents to ask structured questions and one mobile-friendly inbox — very weekend-sized.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/loopback-inbox" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-08-loopback-inbox-1.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-08-loopback-inbox-1.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Shotmaxxing</h3>
+  <p class="what">Mac screen recorder (Product Hunt, Dec 8, solo maker, v1.0) that lets an AI agent film product demos.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> The agent plans the demo steps, the human allows the take, and the agent performs it at a human pace — real typing rhythm, clicks that aren&#x27;t dead-center, automatic zooms on clicks — so the recording looks human-made; it also edits itself with frame-exact trimming.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A thin wrapper around an agent planner driving screen recording plus zoom-on-click and auto-trim — solo-maker scope, demo is the product.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/shotmaxxing" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-08-shotmaxxing-1.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-08-shotmaxxing-1.png" alt="screenshot" loading="lazy"></a>
+</article></div>
+</section>
 <section class="day">
   <h2>2026-12-07 <span class="count">5 ideas</span></h2>
   <div class="grid"><article class="card">
