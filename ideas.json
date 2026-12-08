@@ -3124,6 +3124,51 @@
           "screenshot": "screenshots/2026-12-07-openworker.png"
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "items": [
+        {
+          "name": "Ooz",
+          "what": "Open-source Rust CLI (Show HN, Dec 8) that runs coding agents like Claude Code and Codex inside sandboxed E2B/Daytona VMs, so agent runs are isolated, repeatable, and parallelizable.",
+          "innovative": "The Docker/Git metaphor is literal: `ooz fork` forks a running agent via a copy-on-write disk snapshot plus a checkpoint of its conversation history and plan file, so two agents diverge from the same state, and `ooz merge` merges a fork back through a structured plan file the agents read and write.",
+          "link": "https://github.com/jb41/ooz",
+          "hackathon": "Fork-one-agent-into-two-approaches and merge the winner back is a clean scoped demo — one CLI, one sandbox, one plan file.",
+          "screenshot": "screenshots/2026-12-08-ooz-1.png"
+        },
+        {
+          "name": "OpenCLI",
+          "what": "Open-source tool (32.6k stars, commit Dec 7) that turns any website into a CLI and automates the user's already-logged-in Chrome for AI agents like Claude Code, Cursor, and MCP clients.",
+          "innovative": "No API keys or screenshots: it drives the real logged-in browser and returns a strict JSON contract plus structured DOM snapshots, with 170+ built-in site adapters, per-site warm-tab slot pools, and an adapter-author skill so agents can write new adapters themselves.",
+          "link": "https://github.com/jackwener/OpenCLI",
+          "hackathon": "Ship one adapter plus the JSON/CLI contract for 2-3 sites — the demo is a working command, not a slide.",
+          "screenshot": "screenshots/2026-12-08-opencli-1.png"
+        },
+        {
+          "name": "Evals by Agnost AI",
+          "what": "Product Hunt #1 today (Dec 8): self-maintaining evals for AI agents, built from production traces instead of hand-written test cases.",
+          "innovative": "It turns real production conversations into golden datasets, writes LLM judges and Python checks from where the agent actually failed, calibrates them with human review, simulates tools and world state to test the real agent — then the evals update themselves as traffic changes, and it opens PRs with fixes tested against past runs.",
+          "link": "https://www.producthunt.com/products/agnost-ai",
+          "hackathon": "Ingest traces from one agent, auto-generate judges from its failures, add a human approve/reject calibration step, run the evals in CI.",
+          "screenshot": "screenshots/2026-12-08-evals-by-agnost-ai-1.png"
+        },
+        {
+          "name": "Loopback Inbox",
+          "what": "Open-source inbox (Product Hunt, Dec 8, solo maker) for every question from every agent you run, answerable from your phone.",
+          "innovative": "Agent questions arrive as structured, actionable cards — e.g. a proposed architecture diagram with Approve / Request changes / Ask back — instead of a wall of terminal text, so answering from your phone lets the agent carry straight on instead of stalling for 30 minutes unnoticed.",
+          "link": "https://www.producthunt.com/products/loopback-inbox",
+          "hackathon": "A question queue plus one MCP tool for agents to ask structured questions and one mobile-friendly inbox — very weekend-sized.",
+          "screenshot": "screenshots/2026-12-08-loopback-inbox-1.png"
+        },
+        {
+          "name": "Shotmaxxing",
+          "what": "Mac screen recorder (Product Hunt, Dec 8, solo maker, v1.0) that lets an AI agent film product demos.",
+          "innovative": "The agent plans the demo steps, the human allows the take, and the agent performs it at a human pace — real typing rhythm, clicks that aren't dead-center, automatic zooms on clicks — so the recording looks human-made; it also edits itself with frame-exact trimming.",
+          "link": "https://www.producthunt.com/products/shotmaxxing",
+          "hackathon": "A thin wrapper around an agent planner driving screen recording plus zoom-on-click and auto-trim — solo-maker scope, demo is the product.",
+          "screenshot": "screenshots/2026-12-08-shotmaxxing-1.png"
+        }
+      ]
     }
   ]
 }
