@@ -25,8 +25,51 @@ footer a{color:var(--acc);text-decoration:none}
 <body><div class="wrap">
 <header>
 <h1>Agent Build Ideas</h1>
-<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 336 ideas so far.</p>
+<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 341 ideas so far.</p>
 </header>
+<section class="day">
+  <h2>2026-12-10 <span class="count">5 ideas</span></h2>
+  <div class="grid"><article class="card">
+  <h3>openui</h3>
+  <p class="what">The Open Standard for Generative UI: instead of an agent replying in chat text, it returns structured UI components that render natively, with TypeScript, Python, and Swift SDKs and a React renderer.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> The agent&#x27;s output is a live, interactive component (buttons, tables, forms) with a feedback loop — interacting with the component sends feedback back and re-renders it.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Its &#x27;Burn The Chat&#x27; Buildathon runs Dec 9-20 — ship an agent that returns a working dashboard instead of a text answer, using its templates and SDKs.</p>
+  <p class="links"><a href="https://github.com/thesysdev/openui" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-10-openui.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-10-openui.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>hi0</h3>
+  <p class="what">A minimal local Linux desktop built specifically for agent computer use, running on macOS (Apple Container) and Windows (WSL 2), with a browser demo and Apache-2.0 code.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Deliberately stripped a 12-tool &#x27;Agent OS&#x27; down to 4 &#x27;Code Mode&#x27; MCP tools that batch actions in code instead of burning a round-trip per action — minimal surface area as the feature — plus one-click human takeover and automatic redaction.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A weekend build could ship a 3-4 tool MCP desktop/sandbox with batched code-mode actions and a human-takeover button.</p>
+  <p class="links"><a href="https://www.reddit.com/r/SideProject/comments/1yhi6q7/i_built_a_local_linux_desktop_for_ai_agents_just/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-10-hi0.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-10-hi0.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Fennec</h3>
+  <p class="what">An open-source, self-hostable home for coding agents (Claude Code, Codex, Pi), running in Fennec&#x27;s cloud or on your own hardware, with a unified dashboard, approvals, and monitoring from an iPhone.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> It turns idle machines into agent computers — a cloud agent can SSH into a local Mac to fix code and run its tests there — with per-agent permission modes (Ask / Auto / Ignore) and a `fen` command.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A weekend version: a single-agent dashboard plus remote-machine SSH execution and an approval queue.</p>
+  <p class="links"><a href="https://news.ycombinator.com/item?id=50840570" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-10-fennec.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-10-fennec.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Morrow</h3>
+  <p class="what">A tiny (280 KB) embeddable sandboxed language for AI agent tools, user plugins, customer rules, and typed configs, with a live in-browser playground and checker.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Every script must declare the host tools it may call, and the compiler checks types, purity, and capability contracts before running — `pure fn` can never reach a tool — with instruction/memory budgets and sealed checkpoints for pause/replay.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A minimal capability-declaring DSL with a checker that rejects undeclared tool calls and a deterministic replay log.</p>
+  <p class="links"><a href="https://news.ycombinator.com/item?id=50838334" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-10-morrow.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-10-morrow.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Vevos</h3>
+  <p class="what">The process layer for AI agents: describe a process in plain English or upload a doc/recording and Vevos builds a versioned playbook; any MCP-capable agent checks it through Unison before acting, with every check cited on a tamper-evident Unison Record.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> The check is deterministic — Unison makes no LLM calls, so the same request always gets the same verdict, cited to an exact rule and step — plus a third verdict, &#x27;unknown,&#x27; for steps the playbook doesn&#x27;t cover, so gaps become visible instead of silently passing.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A small MCP server validating proposed actions against a JSON/YAML rulebook, returning conformant / not conformant / unknown with a cited rule and appending each verdict to a hash-chained log.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/vevos-ai" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-10-vevos.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-10-vevos.png" alt="screenshot" loading="lazy"></a>
+</article></div>
+</section>
 <section class="day">
   <h2>2026-12-09 <span class="count">5 ideas</span></h2>
   <div class="grid"><article class="card">
