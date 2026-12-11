@@ -25,8 +25,51 @@ footer a{color:var(--acc);text-decoration:none}
 <body><div class="wrap">
 <header>
 <h1>Agent Build Ideas</h1>
-<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 341 ideas so far.</p>
+<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 346 ideas so far.</p>
 </header>
+<section class="day">
+  <h2>2026-12-11 <span class="count">5 ideas</span></h2>
+  <div class="grid"><article class="card">
+  <h3>Pandra</h3>
+  <p class="what">Open-source CLI (Show HN Dec 11) that packages a coding agent as one pandra.toml — instructions, skills, MCP servers, hooks — pinned in pandra.lock, running isolated from your personal setup on the harness you already have.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> uv-style lockfile reproducibility for agents: pandra add pins each skill/MCP dependency, and anyone can run the exact agent from Git with one command (pandra run github.com/acme/reviewer), harness-agnostic across Claude Code/Codex.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Ship &#x27;uv for agents&#x27; for one harness: TOML spec + lockfile pinning skills/MCPs + isolated config dir, demoed by running a teammate&#x27;s reviewer agent unchanged.</p>
+  <p class="links"><a href="https://github.com/pandra-io/pandra/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-11-pandra.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-11-pandra.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Hronika</h3>
+  <p class="what">Version control / time-travel debugging for AI agents (#6 Product of the Day, Dec 11): step back to any point in a run and try a different approach.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Checkpoints after every inference and tool call so you can branch from the last good state instead of restarting; it explicitly restores agent context, not filesystem or sent-email side effects.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Build &#x27;git bisect for agents&#x27;: replay a failed run from a checkpoint with a swapped prompt/model and diff the two trajectories.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/hronika" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-11-hronika.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-11-hronika.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>hookbrake</h3>
+  <p class="what">Local, offline, zero-dependency guardrails for coding agents (Claude Code, Codex, Gemini CLI, Cursor): blocks destructive commands, redacts secrets in tool output, stops retry loops, trims noisy output.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Git-aware loop breaker hashes (tool, args, git state) — re-running tests after an edit is fine, the 3rd identical failure with no change is blocked; compacted logs keep a retrieve handle printing the original byte-for-byte, and repo config can only tighten, never loosen, your policy.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Pure-stdlib hooks + SQLite state: secret redaction + loop breaker + log compaction, measured as token savings on your own sessions.</p>
+  <p class="links"><a href="https://github.com/appu2712/hookbrake" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-11-hookbrake.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-11-hookbrake.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Cekura CK-EQ</h3>
+  <p class="what">Show HN benchmark (Dec 10) for whether speech-to-speech voice agents actually respond to caller emotion, not just words — 7 agents, 20 scenarios, 280 conversations.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Control-call design separates tone from content: agents scored ~100% when emotion was in the words but ~2% when tone-only, exposing that they read transcripts, not voices.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Mini-eval harness: scripted tone-only vs word-only caller clips run against 2-3 voice agents, scored on acknowledgment — evals demo well.</p>
+  <p class="links"><a href="https://news.ycombinator.com/item?id=50840628" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-11-cekura-ck-eq.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-11-cekura-ck-eq.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Paranormal Activity Monitor</h3>
+  <p class="what">Free macOS utility from a solo maker (#15 on Dec 10) that finds invisible processes your coding agent left running — simulators, Blender, servers — and lets you stop them.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Attributes CPU/RAM to the project that spawned the process, turning Activity Monitor into an agent-cleanup tool instead of a raw process list.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Agent &#x27;janitor&#x27; that maps orphan processes/ports/containers to the agent session that created them and reaps them safely.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/paranormal-activity-monitor" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-11-paranormal-activity-monitor.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-11-paranormal-activity-monitor.png" alt="screenshot" loading="lazy"></a>
+</article></div>
+</section>
 <section class="day">
   <h2>2026-12-10 <span class="count">5 ideas</span></h2>
   <div class="grid"><article class="card">
