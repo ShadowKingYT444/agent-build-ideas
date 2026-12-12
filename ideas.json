@@ -3304,6 +3304,51 @@
           "screenshot": "screenshots/2026-12-11-paranormal-activity-monitor.png"
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "items": [
+        {
+          "name": "agent-hardware",
+          "what": "Virtual peripherals for AI agents — keyboards, cameras, displays, headset, gamepads, USB audio — that the OS treats as real hardware. HN Show Dec 12; release v0.4.2 about 18 hours before the scan.",
+          "innovative": "A daemon keeps devices persistently plugged in across MCP server restarts, with a timeline of what the agent did, device-event injection, and plugging devices into VMs; agents drive it via MCP/CLI/skills rather than screen-scraping APIs.",
+          "link": "https://github.com/gkurt/agent-hardware",
+          "hackathon": "Give a computer-use agent a fake camera/mic/gamepad and demo it passing a hardware-gated flow no API exposes.",
+          "screenshot": "screenshots/2026-12-12-agent-hardware.png"
+        },
+        {
+          "name": "SidePulse",
+          "what": "8 RGB status lights in a MacBook Pro SD-slot card showing whether Claude Code/Codex/Cursor is working, needs input, or finished, even lid-closed. Product Hunt launching Dec 12, #10 Day Rank.",
+          "innovative": "Agent status is controlled by writing a plain-text file (echo a hex color into LEDS.LED) and open-source host software follows the agents — the forgotten SD slot becomes an ambient, glanceable agent-state peripheral instead of another dashboard.",
+          "link": "https://www.producthunt.com/products/sidepulse",
+          "hackathon": "Build a file/LED/webhook ambient status beacon for parallel agents so 'needs input' is visible across the room.",
+          "screenshot": "screenshots/2026-12-12-sidepulse.png"
+        },
+        {
+          "name": "meta-lang",
+          "what": "Single Rust binary that turns AGENTS.md/CLAUDE.md prose rules into an enforceable gate for coding agents. Product Hunt launching Dec 12.",
+          "innovative": "It model-checks your spec and binds ADRs, boundaries, and locked signatures to real code, blocking Claude Code/Cursor/Codex until the gate is green — prose rules that can actually fail a build.",
+          "link": "https://www.producthunt.com/products/meta-lang",
+          "hackathon": "Compile agent instruction files into executable checks/CI gates and demo an agent blocked by its own AGENTS.md.",
+          "screenshot": "screenshots/2026-12-12-meta-lang.png"
+        },
+        {
+          "name": "Tacit Headphones",
+          "what": "Over-ear headphones with 'Silent Speech' — mouth words with no sound and radio sensors in each earcup detect lip/tongue/jaw movement, turning it into text, an AI prompt, or a command; also ANC/transparency. #6 on Product Hunt Dec 11.",
+          "innovative": "Earcup radio sensing instead of face-mounted EMG pads or audible dictation, making silent prompting look like normal headphones.",
+          "link": "https://www.producthunt.com/products/tacit-headphones",
+          "hackathon": "Silent/private agent prompting for open offices, trains, or accessibility demos — even a webcam lip-reading version sells the interaction.",
+          "screenshot": "screenshots/2026-12-12-tacit-headphones.png"
+        },
+        {
+          "name": "tack",
+          "what": "An Anthropic-first terminal agent harness, solo-built; HN Show Dec 11, latest commit Dec 12.",
+          "innovative": "Autonomy follows reversibility — reversible actions run free under a shadow-git snapshot, irreversible ones stop; append-only frozen transcript, a separate reviewer model, and a claimed token cut from 29,720 to 6,964 (-77%).",
+          "link": "https://github.com/Kris1225-hash/tack",
+          "hackathon": "Demo an agent that never asks permission for undoable work but hard-stops, with snapshot proof, before anything irreversible.",
+          "screenshot": "screenshots/2026-12-12-tack.png"
+        }
+      ]
     }
   ]
 }
