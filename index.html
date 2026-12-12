@@ -25,8 +25,51 @@ footer a{color:var(--acc);text-decoration:none}
 <body><div class="wrap">
 <header>
 <h1>Agent Build Ideas</h1>
-<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 346 ideas so far.</p>
+<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 351 ideas so far.</p>
 </header>
+<section class="day">
+  <h2>2026-12-12 <span class="count">5 ideas</span></h2>
+  <div class="grid"><article class="card">
+  <h3>agent-hardware</h3>
+  <p class="what">Virtual peripherals for AI agents — keyboards, cameras, displays, headset, gamepads, USB audio — that the OS treats as real hardware. HN Show Dec 12; release v0.4.2 about 18 hours before the scan.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> A daemon keeps devices persistently plugged in across MCP server restarts, with a timeline of what the agent did, device-event injection, and plugging devices into VMs; agents drive it via MCP/CLI/skills rather than screen-scraping APIs.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Give a computer-use agent a fake camera/mic/gamepad and demo it passing a hardware-gated flow no API exposes.</p>
+  <p class="links"><a href="https://github.com/gkurt/agent-hardware" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-12-agent-hardware.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-12-agent-hardware.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>SidePulse</h3>
+  <p class="what">8 RGB status lights in a MacBook Pro SD-slot card showing whether Claude Code/Codex/Cursor is working, needs input, or finished, even lid-closed. Product Hunt launching Dec 12, #10 Day Rank.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Agent status is controlled by writing a plain-text file (echo a hex color into LEDS.LED) and open-source host software follows the agents — the forgotten SD slot becomes an ambient, glanceable agent-state peripheral instead of another dashboard.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Build a file/LED/webhook ambient status beacon for parallel agents so &#x27;needs input&#x27; is visible across the room.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/sidepulse" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-12-sidepulse.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-12-sidepulse.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>meta-lang</h3>
+  <p class="what">Single Rust binary that turns AGENTS.md/CLAUDE.md prose rules into an enforceable gate for coding agents. Product Hunt launching Dec 12.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> It model-checks your spec and binds ADRs, boundaries, and locked signatures to real code, blocking Claude Code/Cursor/Codex until the gate is green — prose rules that can actually fail a build.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Compile agent instruction files into executable checks/CI gates and demo an agent blocked by its own AGENTS.md.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/meta-lang" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-12-meta-lang.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-12-meta-lang.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Tacit Headphones</h3>
+  <p class="what">Over-ear headphones with &#x27;Silent Speech&#x27; — mouth words with no sound and radio sensors in each earcup detect lip/tongue/jaw movement, turning it into text, an AI prompt, or a command; also ANC/transparency. #6 on Product Hunt Dec 11.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Earcup radio sensing instead of face-mounted EMG pads or audible dictation, making silent prompting look like normal headphones.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Silent/private agent prompting for open offices, trains, or accessibility demos — even a webcam lip-reading version sells the interaction.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/tacit-headphones" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-12-tacit-headphones.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-12-tacit-headphones.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>tack</h3>
+  <p class="what">An Anthropic-first terminal agent harness, solo-built; HN Show Dec 11, latest commit Dec 12.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Autonomy follows reversibility — reversible actions run free under a shadow-git snapshot, irreversible ones stop; append-only frozen transcript, a separate reviewer model, and a claimed token cut from 29,720 to 6,964 (-77%).</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Demo an agent that never asks permission for undoable work but hard-stops, with snapshot proof, before anything irreversible.</p>
+  <p class="links"><a href="https://github.com/Kris1225-hash/tack" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-12-tack.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-12-tack.png" alt="screenshot" loading="lazy"></a>
+</article></div>
+</section>
 <section class="day">
   <h2>2026-12-11 <span class="count">5 ideas</span></h2>
   <div class="grid"><article class="card">
