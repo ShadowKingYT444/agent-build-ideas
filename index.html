@@ -25,8 +25,51 @@ footer a{color:var(--acc);text-decoration:none}
 <body><div class="wrap">
 <header>
 <h1>Agent Build Ideas</h1>
-<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 351 ideas so far.</p>
+<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 356 ideas so far.</p>
 </header>
+<section class="day">
+  <h2>2026-12-13 <span class="count">5 ideas</span></h2>
+  <div class="grid"><article class="card">
+  <h3>Workpiece</h3>
+  <p class="what">Open-source CAD for AI agents that generates assembly instruction videos; its Show HN post (Dec 13) shows a steam engine, RC plane, and espresso machine built in one evening.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> The agent writes parts in a Python layer while checks refuse undrillable or colliding geometry, then it auto-films assembly steps and emits a BOM/drawings, with an OpenFOAM sanity check — manufacturability is enforced during generation, not discovered after printing.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Prompt-to-physical-product: agent-designed part with collision/drillability checks plus an auto-generated assembly video as the demo.</p>
+  <p class="links"><a href="https://news.ycombinator.com/item?id=50878382" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-13-workpiece.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-13-workpiece.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Carillon</h3>
+  <p class="what">Runs a 35B MoE model (Qwen3.6-35B-A3B) split across a ring of ordinary CPU-only PCs, with a chat UI and coding agent (Rust, MIT); Show HN Dec 13.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Every node holds a share of every layer and partial sums are combined via a butterfly exchange; a supervisor self-forms the ring and the agent gets a /ring screen to join/leave nodes. README reports ~55-80 tok/s on 16 rented machines and plainly says it has not yet run on physical PCs.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Pool the room&#x27;s laptops into one agent backend with no GPU — the ring forming live is the demo.</p>
+  <p class="links"><a href="https://github.com/lucapersichini/carillon" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-13-carillon.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-13-carillon.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>CodeClimb</h3>
+  <p class="what">An eval-driven coding agent that runs ~12 hours overnight iterating on experiments while its author sleeps; reported 26 experiments in 11.8h for $74.63, F1 0.66 to 0.76.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> The budget guardrail lives outside the agent: a metering proxy outside the sandbox caps spend, checkpointing resumes after failures, and the run pauses when credits run low — unattended autonomy with an external kill switch.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Sleep-time compute with a kill switch: overnight agent runs behind an external budget meter with checkpoint/pause.</p>
+  <p class="links"><a href="https://www.linkedin.com/posts/pauliusztin_i-built-an-ai-agent-that-runs-for-12-hours-share-7535640515220897793-V_Oy/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-13-codeclimb.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-13-codeclimb.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>100% local Gundam-style VR copilot</h3>
+  <p class="what">Solo-built VR flight-sim MVP where a fully local pipeline (STT + Qwen4 LLM + OpenDecider 4B decision model + Qwen3-TTS, zero cloud APIs) acts as a real-time tactical copilot; posted Dec 12.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Split-brain latency design: a fast 4B decision model handles reactive HUD/override actions (collision-avoidance takeover, CIWS interception, multi-target lock-on) while the bigger LLM handles voice intent, distributed across a workstation plus two ESXi VMs, with WIP OpenBCI EEG feeding player state into decisions.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Fast-decider + slow-planner two-model agent loop for real-time embodied control, fully local.</p>
+  <p class="links"><a href="https://www.reddit.com/r/LocalLLaMA/comments/1yjnee5/i_built_a_100_local_ai_copilot_stt_qwen4/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-13-local-vr-copilot.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-13-local-vr-copilot.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Tabifai</h3>
+  <p class="what">Describe the web data you need and its agents build the scraper, collect and clean results into one table, no code; #3 Product of the Day Dec 12.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Self-repairing scrapers: when a site changes, Tabifai repairs and reruns automatically, pings you about the fix, and can hunt for cheaper alternative sources instead of silently returning stale data.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> A scraper that heals itself and notifies — breakage detection plus an agent repair loop on one niche site, demoed by breaking the target live.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/tabifai" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-13-tabifai.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-13-tabifai.png" alt="screenshot" loading="lazy"></a>
+</article></div>
+</section>
 <section class="day">
   <h2>2026-12-12 <span class="count">5 ideas</span></h2>
   <div class="grid"><article class="card">
