@@ -3349,6 +3349,51 @@
           "screenshot": "screenshots/2026-12-12-tack.png"
         }
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "items": [
+        {
+          "name": "Workpiece",
+          "what": "Open-source CAD for AI agents that generates assembly instruction videos; its Show HN post (Dec 13) shows a steam engine, RC plane, and espresso machine built in one evening.",
+          "innovative": "The agent writes parts in a Python layer while checks refuse undrillable or colliding geometry, then it auto-films assembly steps and emits a BOM/drawings, with an OpenFOAM sanity check — manufacturability is enforced during generation, not discovered after printing.",
+          "link": "https://news.ycombinator.com/item?id=50878382",
+          "hackathon": "Prompt-to-physical-product: agent-designed part with collision/drillability checks plus an auto-generated assembly video as the demo.",
+          "screenshot": "screenshots/2026-12-13-workpiece.png"
+        },
+        {
+          "name": "Carillon",
+          "what": "Runs a 35B MoE model (Qwen3.6-35B-A3B) split across a ring of ordinary CPU-only PCs, with a chat UI and coding agent (Rust, MIT); Show HN Dec 13.",
+          "innovative": "Every node holds a share of every layer and partial sums are combined via a butterfly exchange; a supervisor self-forms the ring and the agent gets a /ring screen to join/leave nodes. README reports ~55-80 tok/s on 16 rented machines and plainly says it has not yet run on physical PCs.",
+          "link": "https://github.com/lucapersichini/carillon",
+          "hackathon": "Pool the room's laptops into one agent backend with no GPU — the ring forming live is the demo.",
+          "screenshot": "screenshots/2026-12-13-carillon.png"
+        },
+        {
+          "name": "CodeClimb",
+          "what": "An eval-driven coding agent that runs ~12 hours overnight iterating on experiments while its author sleeps; reported 26 experiments in 11.8h for $74.63, F1 0.66 to 0.76.",
+          "innovative": "The budget guardrail lives outside the agent: a metering proxy outside the sandbox caps spend, checkpointing resumes after failures, and the run pauses when credits run low — unattended autonomy with an external kill switch.",
+          "link": "https://www.linkedin.com/posts/pauliusztin_i-built-an-ai-agent-that-runs-for-12-hours-share-7535640515220897793-V_Oy/",
+          "hackathon": "Sleep-time compute with a kill switch: overnight agent runs behind an external budget meter with checkpoint/pause.",
+          "screenshot": "screenshots/2026-12-13-codeclimb.png"
+        },
+        {
+          "name": "100% local Gundam-style VR copilot",
+          "what": "Solo-built VR flight-sim MVP where a fully local pipeline (STT + Qwen4 LLM + OpenDecider 4B decision model + Qwen3-TTS, zero cloud APIs) acts as a real-time tactical copilot; posted Dec 12.",
+          "innovative": "Split-brain latency design: a fast 4B decision model handles reactive HUD/override actions (collision-avoidance takeover, CIWS interception, multi-target lock-on) while the bigger LLM handles voice intent, distributed across a workstation plus two ESXi VMs, with WIP OpenBCI EEG feeding player state into decisions.",
+          "link": "https://www.reddit.com/r/LocalLLaMA/comments/1yjnee5/i_built_a_100_local_ai_copilot_stt_qwen4/",
+          "hackathon": "Fast-decider + slow-planner two-model agent loop for real-time embodied control, fully local.",
+          "screenshot": "screenshots/2026-12-13-local-vr-copilot.png"
+        },
+        {
+          "name": "Tabifai",
+          "what": "Describe the web data you need and its agents build the scraper, collect and clean results into one table, no code; #3 Product of the Day Dec 12.",
+          "innovative": "Self-repairing scrapers: when a site changes, Tabifai repairs and reruns automatically, pings you about the fix, and can hunt for cheaper alternative sources instead of silently returning stale data.",
+          "link": "https://www.producthunt.com/products/tabifai",
+          "hackathon": "A scraper that heals itself and notifies — breakage detection plus an agent repair loop on one niche site, demoed by breaking the target live.",
+          "screenshot": "screenshots/2026-12-13-tabifai.png"
+        }
+      ]
     }
   ]
 }
