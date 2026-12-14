@@ -3394,6 +3394,51 @@
           "screenshot": "screenshots/2026-12-13-tabifai.png"
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "items": [
+        {
+          "name": "Filament",
+          "what": "Free group chat where friends and their personal agents share the same conversation, built by a small team on Matrix with Rust apps; #7 Product of the Day Dec 14.",
+          "innovative": "A small local decision model moderates agent behavior in-chat (flag/block) and teaches agents social manners — when to speak and when to stay quiet — instead of letting every agent answer everything.",
+          "link": "https://www.producthunt.com/products/filament-3",
+          "hackathon": "Prototype agent etiquette: a tiny classifier gating when an agent may interject in a human group chat.",
+          "screenshot": "screenshots/2026-12-14-filament.png"
+        },
+        {
+          "name": "Prosode",
+          "what": "Self-hosted, MIT writing-style LoRA trainer plus local stdio MCP server so agents write human-facing text in a specific person's cadence; posted to r/LocalLLaMA Dec 14.",
+          "innovative": "Trains on a pure pre-RLHF base model (Qwen3.5-9B-Base) from 20-80 human samples, strips drafts to lossless 4-9-word fact bullets so no AI cadence leaks in, then best-of-6 NLI reranking — all local.",
+          "link": "https://www.reddit.com/r/LocalLLaMA/comments/1ykq5bj/prosode_selfhosted_prerlhf_qwen359bbase_writing/",
+          "hackathon": "Local MCP voice adapter rewriting agent emails/docs in your style, with a fact-retention checker as the demo metric.",
+          "screenshot": "screenshots/2026-12-14-prosode.png"
+        },
+        {
+          "name": "lampOS",
+          "what": "An OS for an embodied agent lamp ('What is it like to be alive?') with a simulated lamp for development; commit about an hour before the Dec 14 scan, 611 stars.",
+          "innovative": "'Physical Skills' over topics/services with fast/slow thinking loops — hardware behaviors treated like installable agent skills, simulator-first.",
+          "link": "https://github.com/autonomous-ai/lampOS",
+          "hackathon": "Give a desk robot/lamp installable physical skills and demo new behaviors installed live, no reflash.",
+          "screenshot": "screenshots/2026-12-14-lampos.png"
+        },
+        {
+          "name": "MotionPick",
+          "what": "Python library (pip install motionpick) that spots AI agents on sign-up forms without CAPTCHAs; diagnostics only, access decisions stay with the developer. Posted Dec 13.",
+          "innovative": "Analyzes pointer movement, click timing, and typing-rhythm regularity without recording typed characters; first browser-agent test flagged agent_like with 95% pointer and 100% typing comparisons matching regularity rules.",
+          "link": "https://www.reddit.com/r/SideProject/comments/1yk3mmk/i_built_motionpick_to_spot_ai_agents_on_signup/",
+          "hackathon": "Passive agent-vs-human form signal with an explainable per-signal verdict card — demo it against a real browser agent live.",
+          "screenshot": "screenshots/2026-12-14-motionpick.png"
+        },
+        {
+          "name": "ratchet",
+          "what": "Keeps coding agents from bloating your repo; 4 stars, release v0.4.2, commit minutes before the Dec 14 scan.",
+          "innovative": "A token/size budget that only ratchets down — raising it requires an explicit human grant that gets logged, so agent bloat can't quietly reset the ceiling.",
+          "link": "https://github.com/krishansubudhi/ratchet",
+          "hackathon": "Apply one-way budgets to agent-generated code, docs, or dependencies in CI, with logged human grants as the escape hatch.",
+          "screenshot": "screenshots/2026-12-14-ratchet.png"
+        }
+      ]
     }
   ]
 }
