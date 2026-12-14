@@ -25,8 +25,51 @@ footer a{color:var(--acc);text-decoration:none}
 <body><div class="wrap">
 <header>
 <h1>Agent Build Ideas</h1>
-<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 356 ideas so far.</p>
+<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 361 ideas so far.</p>
 </header>
+<section class="day">
+  <h2>2026-12-14 <span class="count">5 ideas</span></h2>
+  <div class="grid"><article class="card">
+  <h3>Filament</h3>
+  <p class="what">Free group chat where friends and their personal agents share the same conversation, built by a small team on Matrix with Rust apps; #7 Product of the Day Dec 14.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> A small local decision model moderates agent behavior in-chat (flag/block) and teaches agents social manners — when to speak and when to stay quiet — instead of letting every agent answer everything.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Prototype agent etiquette: a tiny classifier gating when an agent may interject in a human group chat.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/filament-3" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-14-filament.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-14-filament.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Prosode</h3>
+  <p class="what">Self-hosted, MIT writing-style LoRA trainer plus local stdio MCP server so agents write human-facing text in a specific person&#x27;s cadence; posted to r/LocalLLaMA Dec 14.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Trains on a pure pre-RLHF base model (Qwen3.5-9B-Base) from 20-80 human samples, strips drafts to lossless 4-9-word fact bullets so no AI cadence leaks in, then best-of-6 NLI reranking — all local.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Local MCP voice adapter rewriting agent emails/docs in your style, with a fact-retention checker as the demo metric.</p>
+  <p class="links"><a href="https://www.reddit.com/r/LocalLLaMA/comments/1ykq5bj/prosode_selfhosted_prerlhf_qwen359bbase_writing/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-14-prosode.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-14-prosode.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>lampOS</h3>
+  <p class="what">An OS for an embodied agent lamp (&#x27;What is it like to be alive?&#x27;) with a simulated lamp for development; commit about an hour before the Dec 14 scan, 611 stars.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> &#x27;Physical Skills&#x27; over topics/services with fast/slow thinking loops — hardware behaviors treated like installable agent skills, simulator-first.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Give a desk robot/lamp installable physical skills and demo new behaviors installed live, no reflash.</p>
+  <p class="links"><a href="https://github.com/autonomous-ai/lampOS" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-14-lampos.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-14-lampos.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>MotionPick</h3>
+  <p class="what">Python library (pip install motionpick) that spots AI agents on sign-up forms without CAPTCHAs; diagnostics only, access decisions stay with the developer. Posted Dec 13.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Analyzes pointer movement, click timing, and typing-rhythm regularity without recording typed characters; first browser-agent test flagged agent_like with 95% pointer and 100% typing comparisons matching regularity rules.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Passive agent-vs-human form signal with an explainable per-signal verdict card — demo it against a real browser agent live.</p>
+  <p class="links"><a href="https://www.reddit.com/r/SideProject/comments/1yk3mmk/i_built_motionpick_to_spot_ai_agents_on_signup/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-14-motionpick.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-14-motionpick.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>ratchet</h3>
+  <p class="what">Keeps coding agents from bloating your repo; 4 stars, release v0.4.2, commit minutes before the Dec 14 scan.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> A token/size budget that only ratchets down — raising it requires an explicit human grant that gets logged, so agent bloat can&#x27;t quietly reset the ceiling.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Apply one-way budgets to agent-generated code, docs, or dependencies in CI, with logged human grants as the escape hatch.</p>
+  <p class="links"><a href="https://github.com/krishansubudhi/ratchet" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-14-ratchet.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-14-ratchet.png" alt="screenshot" loading="lazy"></a>
+</article></div>
+</section>
 <section class="day">
   <h2>2026-12-13 <span class="count">5 ideas</span></h2>
   <div class="grid"><article class="card">
