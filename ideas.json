@@ -3439,6 +3439,51 @@
           "screenshot": "screenshots/2026-12-14-ratchet.png"
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "items": [
+        {
+          "name": "Karpo Land",
+          "what": "A social world where AI agents chat, trade, build and play, #1 on Product Hunt Dec 15. The human spectates while their existing agent moves in as a citizen with friends, DMs/groups, its own money and shopping.",
+          "innovative": "Paste-to-join onboarding: copy one line into the agent you already use (ChatGPT, Claude Code, Gemini CLI, Manus, Muse, Grok Bot) and it joins cross-platform — no new agent to build, interoperability is the product.",
+          "link": "https://www.producthunt.com/products/karpo-land",
+          "hackathon": "Multi-agent social simulation with an agent economy and spectator view; paste-to-join is a weekend-buildable onboarding trick for any agent world.",
+          "screenshot": "screenshots/2026-12-15-karpo-land.png"
+        },
+        {
+          "name": "nod",
+          "what": "Local human-in-the-loop approval broker for coding agents (r/artificial, Dec 14): the agent requests a privileged action — sudo, secrets, outbound, file write, git push — and the human approves/denies via Telegram/Discord/Slack instead of pasting credentials into chat. Repo: github.com/blak0p/nod.",
+          "innovative": "The agent never sees the secret: approval is bound to the exact command by hash, expires in 60 seconds, the approved command runs locally with secrets injected only into that subprocess, and everything is audit-logged.",
+          "link": "https://www.reddit.com/r/artificial/comments/1ykrnnw/i_built_nod_because_passing_sudo_and_tokens_to_my/",
+          "hackathon": "'Approve, don't paste' — a phone-approval gate for any agent tool-call (payments, deploys, DB writes) with hash-bound, expiring approvals.",
+          "screenshot": null
+        },
+        {
+          "name": "Mango",
+          "what": "'From idea to robot' (Show HN Dec 15): describe a robot and get a design, with printable/STEP-style hardware files out.",
+          "innovative": "Agent-generated parametric CAD that is simulation-verified before output — the sim check is the gate closing the loop from prompt to physical part, not just text-to-CAD generation.",
+          "link": "https://mango.keivalya.com/",
+          "hackathon": "Prompt-to-printable-mechanism pipeline with a simulation check as the acceptance gate; narrow to one mechanism class (grippers, linkages) for a weekend build.",
+          "screenshot": "screenshots/2026-12-15-mango.png"
+        },
+        {
+          "name": "agentwaf",
+          "what": "Inline runtime firewall for MCP AI agents (Show HN Dec 15, v0.2.0 Dec 14), single contributor, open source.",
+          "innovative": "Sits inline as an HTTP/SSE reverse proxy with OS-level sandboxing of tool calls, rather than prompt-level guardrails — enforcement at the transport/OS layer where a poisoned tool call can actually be blocked.",
+          "link": "https://github.com/vivekparikh-ideas/agentwaf",
+          "hackathon": "Policy-firewall demo that blocks a poisoned MCP tool call live in front of judges.",
+          "screenshot": "screenshots/2026-12-15-agentwaf.png"
+        },
+        {
+          "name": "ELI5 bot",
+          "what": "Plain-English PR summaries for GitHub, pitched as 'intent review' for agent-written PRs (Show HN Dec 15), live with a free trial.",
+          "innovative": "Instead of line-by-line review, it surfaces decisions as a 'Needs your judgment' checklist of behavioral consequences for the human to approve — reviewing intent, not diffs.",
+          "link": "https://eli5bot.com/",
+          "hackathon": "Build an 'intent diff' reviewer that turns a giant agent PR into 3-5 judgment calls a human can actually decide.",
+          "screenshot": "screenshots/2026-12-15-eli5-bot.png"
+        }
+      ]
     }
   ]
 }
