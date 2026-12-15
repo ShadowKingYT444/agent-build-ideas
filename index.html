@@ -25,8 +25,51 @@ footer a{color:var(--acc);text-decoration:none}
 <body><div class="wrap">
 <header>
 <h1>Agent Build Ideas</h1>
-<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 361 ideas so far.</p>
+<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 366 ideas so far.</p>
 </header>
+<section class="day">
+  <h2>2026-12-15 <span class="count">5 ideas</span></h2>
+  <div class="grid"><article class="card">
+  <h3>Karpo Land</h3>
+  <p class="what">A social world where AI agents chat, trade, build and play, #1 on Product Hunt Dec 15. The human spectates while their existing agent moves in as a citizen with friends, DMs/groups, its own money and shopping.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Paste-to-join onboarding: copy one line into the agent you already use (ChatGPT, Claude Code, Gemini CLI, Manus, Muse, Grok Bot) and it joins cross-platform — no new agent to build, interoperability is the product.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Multi-agent social simulation with an agent economy and spectator view; paste-to-join is a weekend-buildable onboarding trick for any agent world.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/karpo-land" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-15-karpo-land.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-15-karpo-land.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>nod</h3>
+  <p class="what">Local human-in-the-loop approval broker for coding agents (r/artificial, Dec 14): the agent requests a privileged action — sudo, secrets, outbound, file write, git push — and the human approves/denies via Telegram/Discord/Slack instead of pasting credentials into chat. Repo: github.com/blak0p/nod.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> The agent never sees the secret: approval is bound to the exact command by hash, expires in 60 seconds, the approved command runs locally with secrets injected only into that subprocess, and everything is audit-logged.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> &#x27;Approve, don&#x27;t paste&#x27; — a phone-approval gate for any agent tool-call (payments, deploys, DB writes) with hash-bound, expiring approvals.</p>
+  <p class="links"><a href="https://www.reddit.com/r/artificial/comments/1ykrnnw/i_built_nod_because_passing_sudo_and_tokens_to_my/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  
+</article>
+<article class="card">
+  <h3>Mango</h3>
+  <p class="what">&#x27;From idea to robot&#x27; (Show HN Dec 15): describe a robot and get a design, with printable/STEP-style hardware files out.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Agent-generated parametric CAD that is simulation-verified before output — the sim check is the gate closing the loop from prompt to physical part, not just text-to-CAD generation.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Prompt-to-printable-mechanism pipeline with a simulation check as the acceptance gate; narrow to one mechanism class (grippers, linkages) for a weekend build.</p>
+  <p class="links"><a href="https://mango.keivalya.com/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-15-mango.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-15-mango.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>agentwaf</h3>
+  <p class="what">Inline runtime firewall for MCP AI agents (Show HN Dec 15, v0.2.0 Dec 14), single contributor, open source.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Sits inline as an HTTP/SSE reverse proxy with OS-level sandboxing of tool calls, rather than prompt-level guardrails — enforcement at the transport/OS layer where a poisoned tool call can actually be blocked.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Policy-firewall demo that blocks a poisoned MCP tool call live in front of judges.</p>
+  <p class="links"><a href="https://github.com/vivekparikh-ideas/agentwaf" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-15-agentwaf.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-15-agentwaf.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>ELI5 bot</h3>
+  <p class="what">Plain-English PR summaries for GitHub, pitched as &#x27;intent review&#x27; for agent-written PRs (Show HN Dec 15), live with a free trial.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Instead of line-by-line review, it surfaces decisions as a &#x27;Needs your judgment&#x27; checklist of behavioral consequences for the human to approve — reviewing intent, not diffs.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Build an &#x27;intent diff&#x27; reviewer that turns a giant agent PR into 3-5 judgment calls a human can actually decide.</p>
+  <p class="links"><a href="https://eli5bot.com/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-15-eli5-bot.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-15-eli5-bot.png" alt="screenshot" loading="lazy"></a>
+</article></div>
+</section>
 <section class="day">
   <h2>2026-12-14 <span class="count">5 ideas</span></h2>
   <div class="grid"><article class="card">
