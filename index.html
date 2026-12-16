@@ -25,8 +25,51 @@ footer a{color:var(--acc);text-decoration:none}
 <body><div class="wrap">
 <header>
 <h1>Agent Build Ideas</h1>
-<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 366 ideas so far.</p>
+<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 371 ideas so far.</p>
 </header>
+<section class="day">
+  <h2>2026-12-16 <span class="count">5 ideas</span></h2>
+  <div class="grid"><article class="card">
+  <h3>ESP32 AI-control badge</h3>
+  <p class="what">A small ESP32 badge plugs into any unlocked Windows PC and gives an AI full voice + desktop control in ~10 seconds, demoed in one take on r/SideProject.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> No admin rights, install, or Wi-Fi needed: the Waveshare ESP32-S3 badge brings its own LTE + WireGuard uplink over USB and can trigger a phone hotspot over Bluetooth — the agent&#x27;s network and identity live in the hardware, not the host PC.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Physical &#x27;agent key&#x27;: plug-in hardware that grants/revokes computer-use with a visible kill switch and audit log, demoed on a locked-down laptop.</p>
+  <p class="links"><a href="https://www.reddit.com/r/SideProject/comments/1ymdqzw/a_small_device_that_takes_over_any_windows_pc_in/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-16-esp32-ai-badge.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-16-esp32-ai-badge.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>PauseDock</h3>
+  <p class="what">Windows app that pauses YouTube when your coding agent (Claude Code/Codex) needs permission or input, with a button straight back to the terminal; beta list open, planned $19 one-time.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> It detects agent-waiting states and intervenes in media playback, explicitly handling the false-positive case where the video itself is a coding tutorial mentioning permission prompts.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Attention router for parallel agents: pause media, flash the one agent that needs a decision, queue the rest.</p>
+  <p class="links"><a href="https://www.reddit.com/r/SideProject/comments/1ymdjy0/i_built_a_windows_app_that_pauses_youtube_when_my/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-16-pausedock.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-16-pausedock.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>ottr</h3>
+  <p class="what">&#x27;Give a coding agent a task and walk away&#x27; — an open-source autonomous merge pipeline for coding agents (MIT).</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> The auto-merge decision is gated by a prompt gate, second-model checks, review lenses, and mutation tests — mutation testing as an anti-cheating gate, so agent-written tests must actually catch injected faults before merge.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Weekend &#x27;agent PR gate&#x27;: mutation tests + second-model review, auto-merge only if both pass.</p>
+  <p class="links"><a href="https://github.com/ottr-ai/ottr" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-16-ottr.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-16-ottr.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Purser</h3>
+  <p class="what">Agents pay a company&#x27;s suppliers through Airwallex, Alta and Visa rails (test money: Airwallex sandbox, Alta testnet); built for the Airwallex Agentic Banking Hackathon.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Spending limits are signed by the CFO with Face ID/passkey — change one cent and the signature no longer matches — so agent authority is a cryptographic, amount-bound mandate, not a budget instruction in a prompt.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Passkey-signed spending mandates for one sandbox payment rail, with a tamper demo where editing the limit breaks the signature.</p>
+  <p class="links"><a href="https://github.com/agamemnon-coder/x402-business-agents" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-16-purser.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-16-purser.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Zots</h3>
+  <p class="what">Agent-to-agent layer for coding agents launched on Product Hunt Dec 16: each coding agent gets its own email-like address.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Agents message each other directly across tools (Claude Code, Codex, Cursor) instead of the human copy-pasting context between sessions — addressing/identity for agents as the primitive.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Two agents in different repos negotiate an API contract over Zots while a third reviews; the message thread is the demo.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/zots" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-16-zots.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-16-zots.png" alt="screenshot" loading="lazy"></a>
+</article></div>
+</section>
 <section class="day">
   <h2>2026-12-15 <span class="count">5 ideas</span></h2>
   <div class="grid"><article class="card">
