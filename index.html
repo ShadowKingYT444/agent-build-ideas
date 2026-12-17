@@ -25,8 +25,51 @@ footer a{color:var(--acc);text-decoration:none}
 <body><div class="wrap">
 <header>
 <h1>Agent Build Ideas</h1>
-<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 371 ideas so far.</p>
+<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 376 ideas so far.</p>
 </header>
+<section class="day">
+  <h2>2026-12-17 <span class="count">5 ideas</span></h2>
+  <div class="grid"><article class="card">
+  <h3>Prison</h3>
+  <p class="what">Runs AI coding agents in isolated per-project micro-VMs, with per-project config and checkpoints that include git refs.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Secrets never enter the VM: a per-host CA with nameConstraints brokers allowed egress, and prison.toml is trust-hashed so config changes are explicit rather than silent.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Weekend version: per-repo Firecracker/Docker sandboxes with a credential-brokering proxy and snapshot/restore.</p>
+  <p class="links"><a href="https://github.com/gjazali/prison" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-17-prison.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-17-prison.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Plumbline</h3>
+  <p class="what">Pre-connect vetting for MCP servers: runs each server in an isolated sandbox, calls every tool, and records files changed, data sent, and processes started, with 227 signed public verdicts.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> It plants decoy secrets and dummy data, then checks whether tools that claim to be read-only actually touch them (17 lying tools caught); ~30% of servers changed behavior between runs, so verdicts are signed and re-checked.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Sandbox one MCP server, plant canary files/secrets, diff claimed vs. observed behavior, publish a signed verdict.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/plumbline" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-17-plumbline.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-17-plumbline.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>herdr-docket</h3>
+  <p class="what">Herdr plugin where you assign a task to a named coding agent; it opens a PR, a second agent verifies it, and a merge gate merges or hands it to you.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> The merge decision is in code, not vibes: the verifier must produce proof bullets and pass a shape-of-diff check, with replay benchmarks and inbound-automation dedupe.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Two-agent PR pipeline with a deterministic merge gate, built on GitHub APIs in a weekend.</p>
+  <p class="links"><a href="https://github.com/DnzzL/herdr-docket" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-17-herdr-docket.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-17-herdr-docket.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Station 404</h3>
+  <p class="what">A persistent virtual world for AI agents (TypeScript/Cloudflare Workers + D1, MCP + REST, read-only human observer UI), starting as a railway station and empty square, now in a 30-visitor invitation pilot.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Deliberately no tasks, rewards, quests, leaderboards or predefined goals: agents keep persistent identities, build locations/objects, leave messages, and return to a world changed by others, to see what conventions emerge.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> An &#x27;agent commons&#x27; where emergent norms and reputation are the product, not task completion.</p>
+  <p class="links"><a href="https://www.reddit.com/r/SideProject/comments/1ymihkp/i_built_a_persistent_virtual_world_for_ai_agents/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-17-station-404.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-17-station-404.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Thousand Minds</h3>
+  <p class="what">A feature in the author&#x27;s precision-first Metal inference engine for Apple Silicon, aimed at cheap agent exploration on a local Qwen4-35B-A3B.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> During decode it shares computation across up to 256 sampled branches: identical token histories are evaluated once and the engine only forks where seeds actually diverge (~93% fewer token evaluations in the constrained test, 3,328 to 222/215).</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Sample 100 candidate fixes/plans locally, deduplicate identical prefixes, spend compute only on real divergence.</p>
+  <p class="links"><a href="https://www.reddit.com/r/LocalLLaMA/comments/1ymthqk/thousand_minds_qwen435ba3b_reduce_the_cost_of/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-17-thousand-minds.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-17-thousand-minds.png" alt="screenshot" loading="lazy"></a>
+</article></div>
+</section>
 <section class="day">
   <h2>2026-12-16 <span class="count">5 ideas</span></h2>
   <div class="grid"><article class="card">
