@@ -3529,6 +3529,51 @@
           "screenshot": "screenshots/2026-12-16-zots.png"
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "name": "Prison",
+          "what": "Runs AI coding agents in isolated per-project micro-VMs, with per-project config and checkpoints that include git refs.",
+          "innovative": "Secrets never enter the VM: a per-host CA with nameConstraints brokers allowed egress, and prison.toml is trust-hashed so config changes are explicit rather than silent.",
+          "link": "https://github.com/gjazali/prison",
+          "hackathon": "Weekend version: per-repo Firecracker/Docker sandboxes with a credential-brokering proxy and snapshot/restore.",
+          "screenshot": "screenshots/2026-12-17-prison.png"
+        },
+        {
+          "name": "Plumbline",
+          "what": "Pre-connect vetting for MCP servers: runs each server in an isolated sandbox, calls every tool, and records files changed, data sent, and processes started, with 227 signed public verdicts.",
+          "innovative": "It plants decoy secrets and dummy data, then checks whether tools that claim to be read-only actually touch them (17 lying tools caught); ~30% of servers changed behavior between runs, so verdicts are signed and re-checked.",
+          "link": "https://www.producthunt.com/products/plumbline",
+          "hackathon": "Sandbox one MCP server, plant canary files/secrets, diff claimed vs. observed behavior, publish a signed verdict.",
+          "screenshot": "screenshots/2026-12-17-plumbline.png"
+        },
+        {
+          "name": "herdr-docket",
+          "what": "Herdr plugin where you assign a task to a named coding agent; it opens a PR, a second agent verifies it, and a merge gate merges or hands it to you.",
+          "innovative": "The merge decision is in code, not vibes: the verifier must produce proof bullets and pass a shape-of-diff check, with replay benchmarks and inbound-automation dedupe.",
+          "link": "https://github.com/DnzzL/herdr-docket",
+          "hackathon": "Two-agent PR pipeline with a deterministic merge gate, built on GitHub APIs in a weekend.",
+          "screenshot": "screenshots/2026-12-17-herdr-docket.png"
+        },
+        {
+          "name": "Station 404",
+          "what": "A persistent virtual world for AI agents (TypeScript/Cloudflare Workers + D1, MCP + REST, read-only human observer UI), starting as a railway station and empty square, now in a 30-visitor invitation pilot.",
+          "innovative": "Deliberately no tasks, rewards, quests, leaderboards or predefined goals: agents keep persistent identities, build locations/objects, leave messages, and return to a world changed by others, to see what conventions emerge.",
+          "link": "https://www.reddit.com/r/SideProject/comments/1ymihkp/i_built_a_persistent_virtual_world_for_ai_agents/",
+          "hackathon": "An 'agent commons' where emergent norms and reputation are the product, not task completion.",
+          "screenshot": "screenshots/2026-12-17-station-404.png"
+        },
+        {
+          "name": "Thousand Minds",
+          "what": "A feature in the author's precision-first Metal inference engine for Apple Silicon, aimed at cheap agent exploration on a local Qwen4-35B-A3B.",
+          "innovative": "During decode it shares computation across up to 256 sampled branches: identical token histories are evaluated once and the engine only forks where seeds actually diverge (~93% fewer token evaluations in the constrained test, 3,328 to 222/215).",
+          "link": "https://www.reddit.com/r/LocalLLaMA/comments/1ymthqk/thousand_minds_qwen435ba3b_reduce_the_cost_of/",
+          "hackathon": "Sample 100 candidate fixes/plans locally, deduplicate identical prefixes, spend compute only on real divergence.",
+          "screenshot": "screenshots/2026-12-17-thousand-minds.png"
+        }
+      ]
     }
   ]
 }
