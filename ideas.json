@@ -3574,6 +3574,51 @@
           "screenshot": "screenshots/2026-12-17-thousand-minds.png"
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "items": [
+        {
+          "name": "Témoin",
+          "what": "Solo-maker Product Hunt launch (Dec 18) that verifies real-world work before an agent releases payment.",
+          "innovative": "It issues a one-time spoken code; the worker films one take saying the code while showing the finished job, and a model checks voice and video on the same timeline via an MCP create_task flow, returning confirmed/refused (maker reports 22/22 on their test set).",
+          "link": "https://www.producthunt.com/products/temoin",
+          "hackathon": "Proof-of-work oracle for agent commerce: spoken nonce + video evidence gating escrow release for deliveries, repairs, or field tasks.",
+          "screenshot": "screenshots/2026-12-18-temoin.png"
+        },
+        {
+          "name": "Socket Index",
+          "what": "Independent index of which chips AI coding agents pick when designing circuit boards (Edition 1: 96 board designs, two frontier coding agents compared).",
+          "innovative": "A calibrated harness simulates design work with distributor part-search tools across a model x product x price-constraint x repetition matrix — one cost sentence flips the MCU pick from 88% to 6%, exposing agent purchasing bias.",
+          "link": "https://socketindex.com/",
+          "hackathon": "Measure agent choice bias in any catalog (parts, APIs, vendors) with a repeatable matrix, not anecdotes.",
+          "screenshot": "screenshots/2026-12-18-socket-index.png"
+        },
+        {
+          "name": "Tandem",
+          "what": "macOS menu-bar app (HN Show, Dec 18) that stops a computer-use agent from burning credits while it waits on long tasks.",
+          "innovative": "The agent writes itself a note and quits during builds/downloads; Tandem watches for finish, wakes it, and a finish check plus the self-written note resume the task.",
+          "link": "https://github.com/sayinkoAI/Tandem",
+          "hackathon": "Sleep/wake scheduler for any long-running agent: note-to-self handoff instead of polling a progress bar.",
+          "screenshot": "screenshots/2026-12-18-tandem.png"
+        },
+        {
+          "name": "burmese-gold",
+          "what": "Six-track benchmark built on 440 real Burmese Messenger customer-business conversations, shipped Dec 18 with a fictional practice kit.",
+          "innovative": "Real data stays private while a public fictional twin (18 cases) lets anyone run the harness; tracks score repeating a write as a safety failure and require a fast-path to defer when unsure.",
+          "link": "https://github.com/expa-ai/burmese-gold",
+          "hackathon": "Private-real / public-fictional eval design for low-resource-language agents without leaking customer data.",
+          "screenshot": "screenshots/2026-12-18-burmese-gold.png"
+        },
+        {
+          "name": "bellhop",
+          "what": "Dynamic-Island-style home for coding agents in the MacBook notch or menu bar (2 stars, commits minutes before the Dec 18 scan).",
+          "innovative": "13 agent hook events feed a tiny local hook over a Unix socket into notch 'wings' that peek/expand for approvals and completions, plus phone push via ntfy — the dead notch becomes the agent status display.",
+          "link": "https://github.com/HMetcalfeW/bellhop",
+          "hackathon": "Ambient agent UI: approvals live in the notch, humans glance instead of tab-switching.",
+          "screenshot": "screenshots/2026-12-18-bellhop.png"
+        }
+      ]
     }
   ]
 }
