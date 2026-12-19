@@ -3619,6 +3619,51 @@
           "screenshot": "screenshots/2026-12-18-bellhop.png"
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "items": [
+        {
+          "name": "Sprocket",
+          "what": "Open-source AI agent for hardware (maker says they are 16) that designs circuit boards and enclosures, writes firmware, and builds companion apps, websites, and games.",
+          "innovative": "BYO API keys plus tool use across KiCad/SolidCraft/Blender-style workflows with datasheet/part search and testing/validation — a full prompt-to-hardware loop, not just a generated PCB layout.",
+          "link": "https://www.producthunt.com/products/sprocket-2",
+          "hackathon": "Prompt-to-hardware pipeline: PCB + enclosure + firmware + validation in one agent loop.",
+          "screenshot": "screenshots/2026-12-19-sprocket.png"
+        },
+        {
+          "name": "B8Grid",
+          "what": "Git-compatible code host/source control designed for teams running many parallel AI coding agents.",
+          "innovative": "Agents claim symbols before editing, query a compiled code graph over MCP, run CI in microVMs, need passkey approval bound to one revision, and land batches speculatively in a single CI round.",
+          "link": "https://www.producthunt.com/products/b8grid",
+          "hackathon": "Multi-agent conflict avoidance: symbol claims + code-graph context + batched landing for parallel agents.",
+          "screenshot": "screenshots/2026-12-19-b8grid.png"
+        },
+        {
+          "name": "Tasklings",
+          "what": "Turns a Claude Code session you steered into a reusable agent (Rust/Tauri/tmux; first public release 2 days ago).",
+          "innovative": "Session distillation: the human-steered trajectory itself, not a hand-written prompt, becomes the reusable agent definition.",
+          "link": "https://github.com/sshah03/tasklings",
+          "hackathon": "'Record once, replay as agent' for any workflow — demo before/after steering.",
+          "screenshot": "screenshots/2026-12-19-tasklings.png"
+        },
+        {
+          "name": "knolo-core",
+          "what": "Framework for agents to share knowledge: pack knowledge into a portable, verifiable 'Knowledge Image', pin by digest, mount locally over MCP.",
+          "innovative": "Docker-image thinking for RAG — deterministic, local-first, no vector DB; answers carry minimum-evidence receipts (KAR) proving exactly which pinned knowledge was used.",
+          "link": "https://github.com/HiveForensics-AI/knolo-core",
+          "hackathon": "Digest-pinned markdown bundle + MCP server + citation receipts is a tight weekend build; provenance is under-explored.",
+          "screenshot": "screenshots/2026-12-19-knolo-core.png"
+        },
+        {
+          "name": "CtrlZ (ctrlz-mcp)",
+          "what": "Self-hosted Apache-2.0 MCP safety/undo proxy for agents touching Postgres, SQLite, Salesforce, Stripe, and HubSpot.",
+          "innovative": "Fail-closed sqlglot AST firewall (catches DROP/TRUNCATE and WHERE NOT (1=2) tautologies), per-agent read scoping/PII redaction, zero-side-effect dry-runs in ROLLBACK/SAVEPOINT, and 1-click topological FK-cascade undo across tables.",
+          "link": "https://www.producthunt.com/products/ctrlz-ctrlz-mcp",
+          "hackathon": "Transactional undo + SQL firewall as a safety layer for database-writing agents.",
+          "screenshot": "screenshots/2026-12-19-ctrlz.png"
+        }
+      ]
     }
   ]
 }
