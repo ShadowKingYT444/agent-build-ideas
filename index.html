@@ -25,8 +25,51 @@ footer a{color:var(--acc);text-decoration:none}
 <body><div class="wrap">
 <header>
 <h1>Agent Build Ideas</h1>
-<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 381 ideas so far.</p>
+<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 386 ideas so far.</p>
 </header>
+<section class="day">
+  <h2>2026-12-19 <span class="count">5 ideas</span></h2>
+  <div class="grid"><article class="card">
+  <h3>Sprocket</h3>
+  <p class="what">Open-source AI agent for hardware (maker says they are 16) that designs circuit boards and enclosures, writes firmware, and builds companion apps, websites, and games.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> BYO API keys plus tool use across KiCad/SolidCraft/Blender-style workflows with datasheet/part search and testing/validation — a full prompt-to-hardware loop, not just a generated PCB layout.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Prompt-to-hardware pipeline: PCB + enclosure + firmware + validation in one agent loop.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/sprocket-2" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-19-sprocket.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-19-sprocket.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>B8Grid</h3>
+  <p class="what">Git-compatible code host/source control designed for teams running many parallel AI coding agents.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Agents claim symbols before editing, query a compiled code graph over MCP, run CI in microVMs, need passkey approval bound to one revision, and land batches speculatively in a single CI round.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Multi-agent conflict avoidance: symbol claims + code-graph context + batched landing for parallel agents.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/b8grid" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-19-b8grid.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-19-b8grid.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Tasklings</h3>
+  <p class="what">Turns a Claude Code session you steered into a reusable agent (Rust/Tauri/tmux; first public release 2 days ago).</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Session distillation: the human-steered trajectory itself, not a hand-written prompt, becomes the reusable agent definition.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> &#x27;Record once, replay as agent&#x27; for any workflow — demo before/after steering.</p>
+  <p class="links"><a href="https://github.com/sshah03/tasklings" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-19-tasklings.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-19-tasklings.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>knolo-core</h3>
+  <p class="what">Framework for agents to share knowledge: pack knowledge into a portable, verifiable &#x27;Knowledge Image&#x27;, pin by digest, mount locally over MCP.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Docker-image thinking for RAG — deterministic, local-first, no vector DB; answers carry minimum-evidence receipts (KAR) proving exactly which pinned knowledge was used.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Digest-pinned markdown bundle + MCP server + citation receipts is a tight weekend build; provenance is under-explored.</p>
+  <p class="links"><a href="https://github.com/HiveForensics-AI/knolo-core" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-19-knolo-core.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-19-knolo-core.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>CtrlZ (ctrlz-mcp)</h3>
+  <p class="what">Self-hosted Apache-2.0 MCP safety/undo proxy for agents touching Postgres, SQLite, Salesforce, Stripe, and HubSpot.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Fail-closed sqlglot AST firewall (catches DROP/TRUNCATE and WHERE NOT (1=2) tautologies), per-agent read scoping/PII redaction, zero-side-effect dry-runs in ROLLBACK/SAVEPOINT, and 1-click topological FK-cascade undo across tables.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Transactional undo + SQL firewall as a safety layer for database-writing agents.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/ctrlz-ctrlz-mcp" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-19-ctrlz.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-19-ctrlz.png" alt="screenshot" loading="lazy"></a>
+</article></div>
+</section>
 <section class="day">
   <h2>2026-12-18 <span class="count">5 ideas</span></h2>
   <div class="grid"><article class="card">
