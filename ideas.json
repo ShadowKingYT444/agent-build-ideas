@@ -3664,6 +3664,51 @@
           "screenshot": "screenshots/2026-12-19-ctrlz.png"
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "items": [
+        {
+          "name": "Prune",
+          "what": "Open-source auditor that measures what each agent in a multi-agent team is actually worth, shown on Show HN Dec 20.",
+          "innovative": "Leave-one-out ablation: remove each agent, rewire the graph, rerun the same tasks with tool results replayed, then paired statistics with 90% CIs and pair-testing of mutually-covering agents — verdicts like 'safe to cut' or 'never ran'. It claims removing the math agent took a LangGraph supervisor quickstart from 9/12 to 12/12.",
+          "link": "https://prune-agents.vercel.app/",
+          "hackathon": "Weekend build: ablation harness for any agent graph — demo it deleting agents and improving the score live.",
+          "screenshot": "screenshots/2026-12-20-prune.png"
+        },
+        {
+          "name": "bob",
+          "what": "3D modeling, lighting and path tracing built for AI agents in one ~1.1 MB dependency-free file (2.2k stars, created in the last 48h).",
+          "innovative": "Agent-native compact scene spec (~1,000 tokens) with compact numeric checks, preview renders and `eval --json`, so an agent iterates on a scene numerically without ever touching a GUI.",
+          "link": "https://github.com/Bndrwe/bob",
+          "hackathon": "Fork the single file and give agents a new domain (CAD, level design, data-viz) with the same spec+eval loop.",
+          "screenshot": "screenshots/2026-12-20-bob.png"
+        },
+        {
+          "name": "Hue",
+          "what": "Test AI agents in simulated Gmail, Slack, Notion, Salesforce and more before production; launched on Product Hunt Dec 20.",
+          "innovative": "Describe a company and Hue fills copies of the agent's apps with months of realistic data — or rebuilds a real situation from the agent's own traces — creating a 'worst-day' simulated world to practice in, exposed over MCP.",
+          "link": "https://www.producthunt.com/products/hue-5",
+          "hackathon": "Build a worst-day simulator for one app (inbox/calendar) that seeds adversarial-but-realistic state from a one-line company description.",
+          "screenshot": "screenshots/2026-12-20-hue.png"
+        },
+        {
+          "name": "Bridge Anything",
+          "what": "A coding-agent skill that gives software with no API — legacy practice, dealer, tax, old ERP systems — a modern interface.",
+          "innovative": "It reverse-engineers where the legacy app stores data and how it reads/writes, then builds a sidecar bridge exposing REST + MCP + CLI, with 7 gated steps and evidence-backed table/column/write mappings recorded in BRIDGE.md / UNKNOWNS.md / DATA-PROTECTION.md.",
+          "link": "https://github.com/duozokker/bridge-anything/blob/main/README.md",
+          "hackathon": "Point it at one unloved desktop app and demo an agent querying and safely writing to it via MCP.",
+          "screenshot": "screenshots/2026-12-20-bridge-anything.png"
+        },
+        {
+          "name": "baguettedb",
+          "what": "One small structured SQLite database per topic that agents, your apps and invited people all work in together, via MCP/CLI/Data API.",
+          "innovative": "Named parameterized SQL 'formulas' and agent 'skills' are stored inside the database itself, every change is logged and undoable, and each database is SQLCipher-encrypted with its own key — the database carries its own agent instructions.",
+          "link": "https://github.com/alexandremgo/baguettedb",
+          "hackathon": "Weekend build: a shareable per-topic agent workspace where the schema, formulas and skills travel inside one encrypted file.",
+          "screenshot": "screenshots/2026-12-20-baguettedb.png"
+        }
+      ]
     }
   ]
 }
