@@ -25,8 +25,51 @@ footer a{color:var(--acc);text-decoration:none}
 <body><div class="wrap">
 <header>
 <h1>Agent Build Ideas</h1>
-<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 386 ideas so far.</p>
+<p class="sub">A daily top-5 of niche things people are building <em>for</em> agents or <em>with</em> agents as part of the product — mined from X, GitHub, HN, Reddit, Product Hunt &amp; LinkedIn. Big-company launches excluded. 391 ideas so far.</p>
 </header>
+<section class="day">
+  <h2>2026-12-20 <span class="count">5 ideas</span></h2>
+  <div class="grid"><article class="card">
+  <h3>Prune</h3>
+  <p class="what">Open-source auditor that measures what each agent in a multi-agent team is actually worth, shown on Show HN Dec 20.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Leave-one-out ablation: remove each agent, rewire the graph, rerun the same tasks with tool results replayed, then paired statistics with 90% CIs and pair-testing of mutually-covering agents — verdicts like &#x27;safe to cut&#x27; or &#x27;never ran&#x27;. It claims removing the math agent took a LangGraph supervisor quickstart from 9/12 to 12/12.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Weekend build: ablation harness for any agent graph — demo it deleting agents and improving the score live.</p>
+  <p class="links"><a href="https://prune-agents.vercel.app/" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-20-prune.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-20-prune.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>bob</h3>
+  <p class="what">3D modeling, lighting and path tracing built for AI agents in one ~1.1 MB dependency-free file (2.2k stars, created in the last 48h).</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Agent-native compact scene spec (~1,000 tokens) with compact numeric checks, preview renders and `eval --json`, so an agent iterates on a scene numerically without ever touching a GUI.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Fork the single file and give agents a new domain (CAD, level design, data-viz) with the same spec+eval loop.</p>
+  <p class="links"><a href="https://github.com/Bndrwe/bob" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-20-bob.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-20-bob.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Hue</h3>
+  <p class="what">Test AI agents in simulated Gmail, Slack, Notion, Salesforce and more before production; launched on Product Hunt Dec 20.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Describe a company and Hue fills copies of the agent&#x27;s apps with months of realistic data — or rebuilds a real situation from the agent&#x27;s own traces — creating a &#x27;worst-day&#x27; simulated world to practice in, exposed over MCP.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Build a worst-day simulator for one app (inbox/calendar) that seeds adversarial-but-realistic state from a one-line company description.</p>
+  <p class="links"><a href="https://www.producthunt.com/products/hue-5" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-20-hue.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-20-hue.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>Bridge Anything</h3>
+  <p class="what">A coding-agent skill that gives software with no API — legacy practice, dealer, tax, old ERP systems — a modern interface.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> It reverse-engineers where the legacy app stores data and how it reads/writes, then builds a sidecar bridge exposing REST + MCP + CLI, with 7 gated steps and evidence-backed table/column/write mappings recorded in BRIDGE.md / UNKNOWNS.md / DATA-PROTECTION.md.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Point it at one unloved desktop app and demo an agent querying and safely writing to it via MCP.</p>
+  <p class="links"><a href="https://github.com/duozokker/bridge-anything/blob/main/README.md" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-20-bridge-anything.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-20-bridge-anything.png" alt="screenshot" loading="lazy"></a>
+</article>
+<article class="card">
+  <h3>baguettedb</h3>
+  <p class="what">One small structured SQLite database per topic that agents, your apps and invited people all work in together, via MCP/CLI/Data API.</p>
+  <p class="innov"><span class="lbl">The innovative part:</span> Named parameterized SQL &#x27;formulas&#x27; and agent &#x27;skills&#x27; are stored inside the database itself, every change is logged and undoable, and each database is SQLCipher-encrypted with its own key — the database carries its own agent instructions.</p>
+  <p class="hack"><span class="lbl">Hackathon angle:</span> Weekend build: a shareable per-topic agent workspace where the schema, formulas and skills travel inside one encrypted file.</p>
+  <p class="links"><a href="https://github.com/alexandremgo/baguettedb" target="_blank" rel="noopener">Original post &rarr;</a></p>
+  <a class="shot" href="screenshots/2026-12-20-baguettedb.png" target="_blank" rel="noopener"><img src="screenshots/2026-12-20-baguettedb.png" alt="screenshot" loading="lazy"></a>
+</article></div>
+</section>
 <section class="day">
   <h2>2026-12-19 <span class="count">5 ideas</span></h2>
   <div class="grid"><article class="card">
